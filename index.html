@@ -727,6 +727,8 @@ let currentCameraMode = 'search', currentVideoTrack = null, currentStopScan = nu
 let sayimMap = {}, sayimKameraMode = false;
 let returnToUrgentModal = false;
 let returnToInventoryModal = false;
+let mpInvDirty = true;   // urunlerde degisiklik oldu mu? (envanter listesi yeniden kurulsun mu)
+let mpInvScroll = 0;     // envanter listesinin kaydirma konumu
 let currentDeliveryProductIdx = null;
 let orderMap = {};
 let orderKameraMode = false;
@@ -2371,6 +2373,7 @@ async function loadProducts() {
     await updateUI();
 }
 async function saveProducts() {
+    mpInvDirty = true;
     try {
         await saveProductsToIDB(products);
         await saveMetadata('printQueue', printQueue);
@@ -3407,6 +3410,7 @@ function viewCompanyProducts(name){
 function closeInventoryModal(){ document.getElementById("inventoryModal").style.display="none"; companyFilter=null; }
 
 function renderInventoryList(){ 
+    mpInvDirty = false;
     let baseList = (companyFilter ? products.filter(p=>p.company===companyFilter) : products).filter(p=>!p.archived);
     let statsEl=document.getElementById("inventoryStats"); 
     if(statsEl){ 
@@ -3471,7 +3475,7 @@ function renderInventoryList(){
             let checked = angebotMultiSelected.includes(p.id);
             return `<div class="envanter-item ${cc}" style="animation-delay:${Math.min(index*0.02,0.3)}s;${checked?'box-shadow:0 0 0 2px #8b5cf6;':''}"><div class="product-name-item" onclick="toggleAngebotSelect(${p.id})" style="display:flex;align-items:center;gap:8px;"><i class="fa-solid ${checked?'fa-square-check':'fa-square'}" style="color:#8b5cf6;flex-shrink:0;"></i>${getCategoryBadge(p.category)}${escapeHtml(p.name)} <span style="color:var(--text-secondary);font-weight:600">(${p.quantity})</span>${expiredTag(p)}</div></div>`;
         }
-        return `<div class="envanter-item ${cc}" style="animation-delay:${Math.min(index*0.02,0.3)}s"><div class="product-name-item" onclick="returnToInventoryModal=true;document.getElementById('inventoryModal').style.display='none';openProductDetailModal(${idx})">${getCategoryBadge(p.category)}${escapeHtml(p.name)} <span style="color:var(--text-secondary);font-weight:600">(${p.quantity})</span>${expiredTag(p)}${p.note&&p.note.trim()?`<i class="fa-regular fa-note-sticky" title="${t('noteTitle')}" style="margin-left:6px;color:#0284c7;font-size:0.82rem;"></i>`:''}</div><div class="envanter-item-actions"><button onclick="quickAdjustOrder(${idx},1)" style="background:linear-gradient(135deg,#8b5cf6,#7c3aed);">Spr +</button><button onclick="quickAdjustOrder(${idx},-1)" style="background:linear-gradient(135deg,#a78bfa,#8b5cf6);">Spr -</button><button class="btn-add-queue-list" onclick="addToPrintQueue(products[${idx}])"><i class="fa-solid fa-tag" style="margin-right:3px;font-size:0.6rem"></i>${t('lblEtiket')}</button></div></div>`;
+        return `<div class="envanter-item ${cc}" style="animation-delay:${Math.min(index*0.02,0.3)}s"><div class="product-name-item" onclick="returnToInventoryModal=true;mpInvScroll=(document.getElementById('modalProductList')||{}).scrollTop||0;document.getElementById('inventoryModal').style.display='none';openProductDetailModal(${idx})">${getCategoryBadge(p.category)}${escapeHtml(p.name)} <span style="color:var(--text-secondary);font-weight:600">(${p.quantity})</span>${expiredTag(p)}${p.note&&p.note.trim()?`<i class="fa-regular fa-note-sticky" title="${t('noteTitle')}" style="margin-left:6px;color:#0284c7;font-size:0.82rem;"></i>`:''}</div><div class="envanter-item-actions"><button onclick="quickAdjustOrder(${idx},1)" style="background:linear-gradient(135deg,#8b5cf6,#7c3aed);">Spr +</button><button onclick="quickAdjustOrder(${idx},-1)" style="background:linear-gradient(135deg,#a78bfa,#8b5cf6);">Spr -</button><button class="btn-add-queue-list" onclick="addToPrintQueue(products[${idx}])"><i class="fa-solid fa-tag" style="margin-right:3px;font-size:0.6rem"></i>${t('lblEtiket')}</button></div></div>`;
     }).join('');
 }
 function setInventoryFilter(mode){ inventoryFilterMode=mode; renderInventoryList(); }
@@ -3558,7 +3562,8 @@ function closeProductDetailModal(){
     if(returnToInventoryModal){
         returnToInventoryModal=false;
         document.getElementById("inventoryModal").style.display="flex";
-        renderInventoryList();
+        if(mpInvDirty) renderInventoryList();
+        let mpInvL=document.getElementById('modalProductList'); if(mpInvL) mpInvL.scrollTop=mpInvScroll||0;
     }
 }
 // ==============================================================
