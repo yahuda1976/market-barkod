@@ -1,8 +1,8 @@
 /* Market Pro service worker — offline-first cache for the app shell
-   and all vendored libraries. Cache name bumped to marketpro-v3 so
+   and all vendored libraries. Cache name bumped to marketpro-v4 so
    this version replaces any older service worker. API calls
    (Open Food Facts, Google) are never cached here. */
-const CACHE_NAME = 'marketpro-v3';
+const CACHE_NAME = 'marketpro-v4';
 const APP_FILES = [
   './',
   'index.html',
