@@ -34,10 +34,8 @@
         *{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',system-ui,-apple-system,sans-serif}
         body{background: linear-gradient(135deg, #e0f2fe 0%, #bae6fd 50%, #e0f2fe 100%);display:flex;justify-content:center;min-height:100vh;padding:12px;color:var(--text-primary)}
         .app-container{max-width:550px;width:100%;background:var(--bg-card);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);border-radius:28px;padding:12px 16px;border:1px solid var(--glass-border);box-shadow:0 25px 50px -12px rgba(0,0,0,0.15);animation:fadeInUp 0.5s ease}
-        .result-area{background: linear-gradient(145deg, rgba(209,250,229,0.9), rgba(167,243,208,0.65));backdrop-filter:blur(12px);border-radius:28px;padding:30px;text-align:center;margin-bottom:12px;min-height:160px;border:1px solid rgba(16,185,129,0.25);position:relative;box-shadow:inset 0 1px 0 rgba(255,255,255,0.15);transition:all 0.3s ease}
-        .result-area-main{background:linear-gradient(145deg, rgba(209,250,229,0.9), rgba(167,243,208,0.65));border-color:rgba(16,185,129,0.25);padding:16px;min-height:110px;margin-bottom:8px}
-        .result-area-main .result-placeholder{color:var(--text-secondary);font-size:1rem}
-        .result-placeholder{color:var(--text-secondary);font-size:1.15rem;font-weight:600;letter-spacing:0.4px}
+        .result-area{background: linear-gradient(145deg, rgba(209,250,229,0.9), rgba(167,243,208,0.65));backdrop-filter:blur(12px);border-radius:28px;padding:26px;text-align:center;margin-bottom:12px;min-height:140px;border:1px solid rgba(16,185,129,0.25);position:relative;box-shadow:inset 0 1px 0 rgba(255,255,255,0.15);transition:all 0.3s ease}
+        .result-placeholder{color:var(--text-secondary);font-size:1.02rem;font-weight:600;letter-spacing:0.4px}
         .result-price{font-size:2.6rem;font-weight:900;color:#059669;margin:10px 0;font-family:'Outfit',sans-serif;text-shadow:0 2px 10px rgba(5,150,105,0.25)}
         .result-name{font-size:1.3rem;font-weight:800;color:var(--product-name-color);text-transform:uppercase;margin-bottom:6px;font-family:'Outfit',sans-serif;letter-spacing:0.5px}
         .product-image{max-width:100%;max-height:150px;border-radius:20px;margin:12px auto;display:block;object-fit:contain;box-shadow:0 8px 24px rgba(0,0,0,0.3)}
@@ -49,8 +47,7 @@
         .btn:hover{transform:translateY(-2px);box-shadow:0 10px 25px -5px rgba(0,0,0,0.3)}
         .btn-primary{background:linear-gradient(135deg,#3b82f6,#2563eb);box-shadow:0 4px 15px rgba(59,130,246,0.3)}
         .btn-success{background:linear-gradient(135deg,#10b981,#059669);box-shadow:0 4px 15px rgba(16,185,129,0.3)}
-        .button-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:6px 0}
-        .button-grid .btn{min-height:56px;padding:12px 10px}
+        .button-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:8px 0}
         .modal{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(15,23,42,0.92);backdrop-filter:blur(8px);justify-content:center;align-items:center;z-index:1000;animation:fadeIn 0.2s ease}
         .modal-content{background:linear-gradient(145deg,rgba(224,242,254,0.97),rgba(191,219,254,0.93));width:92%;max-width:550px;border-radius:32px;padding:24px;max-height:88%;overflow-y:auto;overflow-x:hidden;color:var(--text-primary);border:1px solid var(--glass-border);box-shadow:0 25px 50px -12px rgba(0,0,0,0.15);animation:slideUp 0.35s cubic-bezier(0.16,1,0.3,1)}
         .modal-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;padding-bottom:12px;border-bottom:1px solid rgba(255,255,255,0.06);flex-wrap:nowrap;gap:10px}
@@ -63,11 +60,11 @@
         .product-list-simple{display:flex;flex-direction:column;gap:10px;max-height:52vh;overflow-y:auto;padding-right:4px}
         .product-list-simple::-webkit-scrollbar{width:4px}
         .product-list-simple::-webkit-scrollbar-thumb{background:rgba(255,255,255,0.15);border-radius:10px}
-        .envanter-item{background:rgba(255,255,255,0.55);border-radius:16px;padding:10px 12px;display:flex;flex-direction:column;gap:8px;transition:all 0.2s ease;border:1px solid transparent;animation:fadeInUp 0.3s ease forwards;opacity:0}
+        .envanter-item{background:rgba(255,255,255,0.55);border-radius:20px;padding:14px 16px;display:flex;flex-direction:column;gap:10px;transition:all 0.2s ease;border:1px solid transparent;animation:fadeInUp 0.3s ease forwards;opacity:0}
         .envanter-item:hover{background:rgba(255,255,255,0.8);transform:translateX(4px);border-color:rgba(59,130,246,0.15)}
         .envanter-item-actions{display:flex;gap:8px}
-        .envanter-item-actions button{flex:1;min-width:0;border:none;border-radius:14px;padding:9px 6px;color:white;font-weight:800;font-size:0.7rem;cursor:pointer;transition:all 0.2s;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-        .product-name-item{cursor:pointer;font-weight:700;font-size:0.9rem;letter-spacing:0.1px;padding:2px 0;line-height:1.4;color:var(--product-name-color)}
+        .envanter-item-actions button{flex:1;min-width:0;border:none;border-radius:16px;padding:12px 6px;color:white;font-weight:800;font-size:0.75rem;cursor:pointer;transition:all 0.2s;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+        .product-name-item{cursor:pointer;font-weight:700;font-size:0.9rem;letter-spacing:0.1px;padding:4px 0;line-height:1.4;color:var(--product-name-color)}
         .btn-add-queue-list{background:linear-gradient(135deg,#f59e0b,#d97706);box-shadow:0 2px 8px rgba(245,158,11,0.25)}
         .btn-add-queue-list:hover{transform:scale(1.05)}
         .product-detail-card{border-radius:32px;padding:24px;text-align:center;font-size:1rem;background:rgba(255,255,255,0.5);border:1px solid rgba(59,130,246,0.1)}
@@ -107,18 +104,13 @@
         .expiry-critical{background:linear-gradient(135deg,#fca5a5,#f87171)!important;border:3px solid #b91c1c!important;animation:criticalPulse 0.6s ease-in-out infinite}
         @keyframes criticalPulse{0%,100%{box-shadow:0 0 18px rgba(185,28,28,0.6);opacity:1}50%{box-shadow:0 0 38px rgba(185,28,28,0.95);opacity:1}}
         @keyframes mpRedPulse{0%,100%{box-shadow:0 0 12px rgba(239,68,68,0.5);opacity:1}50%{box-shadow:0 0 26px rgba(239,68,68,0.85);opacity:1}}
-        .expiry-yellow{background:linear-gradient(135deg,#fef9c3,#fde047)!important;border:2px solid #eab308!important;box-shadow:0 0 8px rgba(234,179,8,0.25)!important}
+        .expiry-yellow{background:linear-gradient(135deg,#fde68a,#fcd34d)!important;border:2px solid #f59e0b!important;box-shadow:0 0 12px rgba(245,158,11,0.25)!important}
         .expiry-green{background:linear-gradient(135deg,#a7f3d0,#6ee7b7)!important;border:2px solid #10b981!important;box-shadow:0 0 12px rgba(16,185,129,0.25)!important}
         .expiry-zero-stock{background:linear-gradient(135deg,#e2e8f0,#cbd5e1)!important;border:2px solid #64748b!important;box-shadow:0 0 12px rgba(100,116,139,0.2)!important;opacity:1}
         .expiry-no-date{background:linear-gradient(135deg,#ddd6fe,#c4b5fd)!important;border:2px solid #8b5cf6!important;box-shadow:0 0 12px rgba(139,92,246,0.25)!important}
         .expiry-dormant{background:linear-gradient(135deg,#d1d5db,#9ca3af)!important;border:2px solid #6b7280!important;opacity:0.75;filter:grayscale(0.3)}
         .expiry-expired{background:linear-gradient(135deg,#fca5a5,#ef4444)!important;border:3px solid #7f1d1d!important;animation:expiredPulse 0.4s ease-in-out infinite;outline:2px dashed #7f1d1d;outline-offset:3px}
         @keyframes expiredPulse{0%,100%{box-shadow:0 0 18px rgba(127,29,29,0.7);opacity:1}50%{box-shadow:0 0 40px rgba(127,29,29,1);opacity:1}}
-        @keyframes mpHapFlash{0%,100%{opacity:1;transform:scale(1)}50%{opacity:0.55;transform:scale(1.08)}}
-        .mp-skt-hap-flash{animation:mpHapFlash 0.6s ease-in-out infinite!important;display:inline-block}
-        .mp-skt-hap-flash-fast{animation:mpHapFlash 0.4s ease-in-out infinite!important;display:inline-block}
-        .mp-skt-hap-flash-med{animation:mpHapFlash 1.0s ease-in-out infinite!important;display:inline-block}
-        .expiry-today{background:linear-gradient(135deg,#fecaca,#f87171)!important;border:3px solid #7f1d1d!important;animation:expiredPulse 0.4s ease-in-out infinite;outline:2px dashed #7f1d1d;outline-offset:3px}
         @keyframes bannerPulse{0%,100%{box-shadow:0 4px 15px rgba(239,68,68,0.35)}50%{box-shadow:0 4px 26px rgba(239,68,68,0.7)}}
         @keyframes confettiFall{0%{transform:translateY(-20px) rotate(0deg);opacity:1}100%{transform:translateY(105vh) rotate(540deg);opacity:0}}
         .confetti-piece{position:fixed;top:-20px;pointer-events:none;z-index:99999;animation:confettiFall linear forwards}
@@ -140,14 +132,6 @@
         .blink-badge{color:white;font-weight:900;font-size:0.68rem;padding:3px 9px;border-radius:10px;margin-left:6px;display:inline-block;vertical-align:middle;animation:blinkBadge 1s steps(1) infinite;letter-spacing:0.3px}
         @keyframes blinkBadge{0%,49%{opacity:1}50%,100%{opacity:0.3}}
         .hidden{display:none}
-        .mp-hizli,.mp-hizli .modal-content{animation:none!important}
-        .envanter-item.mp-hizli-row{animation:none!important;opacity:1}
-        .envanter-item.mp-hizli-row.expiry-critical{animation:criticalPulse 0.6s ease-in-out infinite!important}
-        .envanter-item.mp-hizli-row.expiry-red{animation:mpRedPulse 1.0s ease-in-out infinite!important}
-        .envanter-item.mp-hizli-row.expiry-expired,.envanter-item.mp-hizli-row.expiry-today{animation:expiredPulse 0.4s ease-in-out infinite!important}
-        .envanter-item.mp-hizli-row .mp-skt-hap-flash{animation:mpHapFlash 0.6s ease-in-out infinite!important}
-        .envanter-item.mp-hizli-row .mp-skt-hap-flash-fast{animation:mpHapFlash 0.4s ease-in-out infinite!important}
-        .envanter-item.mp-hizli-row .mp-skt-hap-flash-med{animation:mpHapFlash 1.0s ease-in-out infinite!important}
         .dh-edit-card{border-radius:24px;padding:14px 16px;margin-bottom:8px;background:rgba(139,92,246,0.10);border:2px solid #8b5cf6;}
         body.dark-mode .dh-edit-card{background:#1e1b4b;border-color:#8b5cf6;}
         .dh-edit-title{font-weight:900;font-size:0.85rem;color:#8b5cf6;margin-bottom:8px;}
@@ -200,7 +184,7 @@
         .result-image-btn{background:linear-gradient(135deg,#f59e0b,#d97706);border:none;border-radius:40px;padding:9px 18px;color:white;font-weight:700;font-size:0.78rem;cursor:pointer;margin:6px 4px;box-shadow:0 4px 12px rgba(245,158,11,0.2);transition:all 0.2s;border:1px solid rgba(255,255,255,0.1)}
         .result-image-btn:hover{transform:translateY(-1px);filter:brightness(1.1)}
         .app-header-title{font-family:'Outfit',sans-serif;font-size:1.3rem;font-weight:900;background:linear-gradient(135deg,#f87171,#fdba74);-webkit-background-clip:text;-webkit-text-fill-color:transparent;letter-spacing:0.5px;text-shadow:none}
-        .nav-card{background:linear-gradient(135deg,#3b82f6,#2563eb);border:1px solid rgba(59,130,246,0.3);border-radius:18px;padding:10px 14px;cursor:pointer;display:flex;align-items:center;justify-content:space-between;transition:all 0.3s ease;margin-top:6px;font-size:0.92rem}
+        .nav-card{background:linear-gradient(135deg,#3b82f6,#2563eb);border:1px solid rgba(59,130,246,0.3);border-radius:18px;padding:14px 18px;cursor:pointer;display:flex;align-items:center;justify-content:space-between;transition:all 0.3s ease;margin-top:10px;font-size:0.92rem}
         .nav-card:hover{transform:translateY(-2px);background:linear-gradient(135deg,#2563eb,#1d4ed8);box-shadow:0 10px 25px -5px rgba(59,130,246,0.3)}
         .nav-card .nav-title{font-size:0.9rem;font-weight:800;color:#ffffff;letter-spacing:0.5px}
         .nav-card .nav-badge{background:rgba(255,255,255,0.25);border-radius:20px;padding:4px 14px;font-size:0.8rem;font-weight:800;color:#ffffff}
@@ -250,8 +234,6 @@
         body.dark-mode .wd-product{background:rgba(255,255,255,0.06)}
         body.dark-mode .history-card{background:rgba(255,255,255,0.08)}
         body.dark-mode .result-area{background:linear-gradient(145deg,rgba(6,78,59,0.55),rgba(4,47,46,0.65));border-color:rgba(16,185,129,0.35)}
-        body.dark-mode .result-area-main{background:linear-gradient(145deg,rgba(6,78,59,0.55),rgba(4,47,46,0.65));border-color:rgba(16,185,129,0.35)}
-        body.dark-mode .result-area-main .result-placeholder{color:var(--text-secondary)}
         body.dark-mode .modal-content{background:linear-gradient(145deg,rgba(15,23,42,0.97),rgba(30,41,59,0.95))}
         #inventoryModal .modal-content{display:flex;flex-direction:column;width:100%;max-width:100%;height:100vh;max-height:100vh;border-radius:0;padding:14px 16px;padding-top:calc(14px + env(safe-area-inset-top,0px));padding-bottom:calc(14px + env(safe-area-inset-bottom,0px))}
         #inventoryModal #modalProductList{flex:1;max-height:none}
@@ -268,7 +250,7 @@
         body.dark-mode .drawer-btn{background:rgba(59,130,246,0.15);color:#f1f5f9;border-color:rgba(59,130,246,0.2)}
         body.dark-mode .drawer-btn:hover{background:rgba(59,130,246,0.28)}
         body.dark-mode .product-detail-card{background:rgba(255,255,255,0.06)}
-        .expiry-red,.expiry-critical,.expiry-yellow,.expiry-green,.expiry-zero-stock,.expiry-no-date,.expiry-expired,.expiry-today{color:#1e293b!important}
+        .expiry-red,.expiry-critical,.expiry-yellow,.expiry-green,.expiry-zero-stock,.expiry-no-date,.expiry-expired{color:#1e293b!important}
         .envanter-item[class*="expiry-"] .product-name-item{color:#1e293b!important}
         .product-detail-card[class*="expiry-"] .detail-urun-adi{color:#1e293b!important}
         .envanter-item[class*="expiry-"] .product-name-item span[style*="text-secondary"]{color:#475569!important}
@@ -335,25 +317,24 @@ body.dark-mode .skt-etiket{background:#1e293b;color:#ffffff;}
         <button class="drawer-btn" onclick="closeDrawer();openWeeklyDeliveryModal();"><i class="fa-solid fa-truck-ramp-box" style="width:20px;text-align:center"></i> <span id="weeklyDeliveryDrawerLabel">HAFTALIK TESLIMATLAR</span></button>
         <button class="drawer-btn" onclick="closeDrawer();exportToCSV();"><i class="fa-solid fa-file-csv" style="width:20px;text-align:center"></i> <span data-i18n="btnCsv">CSV RAPORU INDIR</span></button>
         <button class="drawer-btn" onclick="closeDrawer();printReport();"><i class="fa-solid fa-print" style="width:20px;text-align:center"></i> <span data-i18n="btnYazdir">ENVANTERI YAZDIR</span></button>
-        <button class="drawer-btn" onclick="closeDrawer();openMpFireModal();"><i class="fa-solid fa-fire" style="width:20px;text-align:center"></i> FİRE LİSTESİ</button>
         <div class="drawer-sep"></div><div class="drawer-group-title"><i class="fa-solid fa-sliders" style="margin-right:6px"></i><span data-i18n="drawerDiger">DIGER</span></div>
         <button class="drawer-btn" onclick="closeDrawer();compressAllImages();"><i class="fa-solid fa-compress" style="width:20px;text-align:center"></i> <span data-i18n="btnSikistir">RESIMLERI SIKISTIR</span></button>
     </div>
 </div>
 <div class="app-container">
-    <div style="display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:6px;margin-bottom:8px">
+    <div style="display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:6px;margin-bottom:14px">
         <button onclick="openDrawer()" class="menu-btn"><i class="fa-solid fa-bars"></i></button>
         <div style="text-align:center" class="app-header-title">MARKET PRO</div>
         <div id="liveClock"><span id="clockTime">--:--:--</span><span class="clock-date" id="clockDate">--/--</span></div>
     </div>
-    <div id="urgentBanner" class="hidden" onclick="openUrgentModal()" style="cursor:pointer;background:linear-gradient(135deg,#ef4444,#b91c1c);border-radius:20px;padding:8px 12px;margin-bottom:8px;display:flex;align-items:center;gap:8px;animation:bannerPulse 2s ease-in-out infinite;">
+    <div id="urgentBanner" class="hidden" onclick="openUrgentModal()" style="cursor:pointer;background:linear-gradient(135deg,#ef4444,#b91c1c);border-radius:20px;padding:10px 14px;margin-bottom:10px;display:flex;align-items:center;gap:8px;animation:bannerPulse 2s ease-in-out infinite;">
         <i class="fa-solid fa-triangle-exclamation" style="color:white;font-size:1.15rem;flex-shrink:0;"></i>
         <div style="color:white;font-weight:800;font-size:0.78rem;line-height:1.3;" id="urgentBannerText"></div>
     </div>
-    <div class="result-area result-area-main" onclick="openCameraModal('search')" style="cursor:pointer;display:flex;align-items:center;justify-content:center;"><button onclick="event.stopPropagation();startVoiceSearch()" style="position:absolute;top:6px;right:8px;left:auto;transform:none;background:rgba(59,130,246,0.9);color:white;border:none;border-radius:50%;width:36px;height:36px;font-size:16px;cursor:pointer;display:flex;align-items:center;justify-content:center;backdrop-filter:blur(4px);z-index:2;box-shadow:0 2px 8px rgba(0,0,0,0.2);"><i class="fa-solid fa-microphone"></i></button><div class="result-placeholder"><i class="fa-solid fa-camera" style="margin-right:8px"></i><span data-i18n="scanPlaceholder">BARKOD OKUTUN</span></div></div>
+    <div class="result-area" onclick="openCameraModal('search')" style="cursor:pointer;display:flex;align-items:center;justify-content:center;"><button onclick="event.stopPropagation();startVoiceSearch()" style="position:absolute;top:8px;left:50%;transform:translateX(-50%);background:rgba(59,130,246,0.9);color:white;border:none;border-radius:50%;width:54px;height:54px;font-size:23px;cursor:pointer;display:flex;align-items:center;justify-content:center;backdrop-filter:blur(4px);z-index:2;box-shadow:0 2px 8px rgba(0,0,0,0.2);"><i class="fa-solid fa-microphone"></i></button><div class="result-placeholder"><i class="fa-solid fa-camera" style="margin-right:8px"></i><span data-i18n="scanPlaceholder">BARKOD OKUTUN</span></div></div>
     <div class="button-grid">
         <button class="btn" id="addBtn" style="background:linear-gradient(135deg,#10b981,#059669);box-shadow:0 4px 15px rgba(16,185,129,0.3);"><i class="fa-solid fa-plus" style="margin-right:6px"></i><span data-i18n="btnAdd">URUN EKLE</span></button>
-        <button class="btn" id="searchBtn" style="background:linear-gradient(135deg,#ef4444,#dc2626);box-shadow:0 4px 15px rgba(239,68,68,0.3);min-height:56px;font-size:0.95rem;"><i class="fa-solid fa-magnifying-glass" style="margin-right:6px"></i><span data-i18n="btnSearch">SORGULA</span></button>
+        <button class="btn" id="searchBtn" style="background:linear-gradient(135deg,#ef4444,#dc2626);box-shadow:0 4px 15px rgba(239,68,68,0.3);min-height:72px;font-size:0.95rem;"><i class="fa-solid fa-magnifying-glass" style="margin-right:6px"></i><span data-i18n="btnSearch">SORGULA</span></button>
     </div>
     <div class="button-grid">
         <button class="btn btn-success" id="productSearchBtn"><i class="fa-solid fa-building" style="margin-right:6px"></i><span data-i18n="btnCompanies">FIRMALAR</span></button>
@@ -366,10 +347,6 @@ body.dark-mode .skt-etiket{background:#1e293b;color:#ffffff;}
     <div onclick="openOrderModeModal()" class="nav-card" style="background:linear-gradient(135deg,#8b5cf6,#7c3aed);border-color:rgba(139,92,246,0.3);">
         <div class="nav-title"><i class="fa-solid fa-cart-flatbed" style="margin-right:8px"></i><span data-i18n="btnSiparisModu">SIPARIS MODU</span></div>
         <div id="orderModeBadge" class="nav-badge">0</div>
-    </div>
-    <div onclick="openMpSabahModal()" class="nav-card">
-        <div class="nav-title"><i class="fa-solid fa-calendar-days" style="margin-right:8px"></i>BUGÜN SKT</div>
-        <div class="nav-badge">SKT</div>
     </div>
 </div>
 <div id="resultModal" class="modal"><div class="modal-content"><div class="result-area" id="resultArea" style="margin:0;"></div></div></div>
@@ -395,7 +372,7 @@ body.dark-mode .skt-etiket{background:#1e293b;color:#ffffff;}
         <button id="switchCamBtn" onclick="switchCamera()" style="background:linear-gradient(135deg,#8b5cf6,#6d28d9);padding:14px 24px;border-radius:40px;color:white;font-weight:800;border:none;cursor:pointer;box-shadow:0 4px 15px rgba(139,92,246,0.3);transition:all 0.2s"><i class="fa-solid fa-camera-rotate" style="margin-right:6px"></i><span data-i18n="btnKameraDegistir">KAMERA</span></button>
         <button id="closeFocusBtn" onclick="toggleCloseFocus()" style="background:linear-gradient(135deg,#06b6d4,#0891b2);padding:14px 24px;border-radius:40px;color:white;font-weight:800;border:none;cursor:pointer;box-shadow:0 4px 15px rgba(6,182,212,0.3);transition:all 0.2s"><i class="fa-solid fa-magnifying-glass-plus" style="margin-right:6px"></i><span data-i18n="btnYakin">YAKIN</span></button>
         <button id="torchToggleBtn" onclick="toggleTorch()" style="background:linear-gradient(135deg,#f59e0b,#d97706);padding:14px 24px;border-radius:40px;color:white;font-weight:800;border:none;cursor:pointer;box-shadow:0 4px 15px rgba(245,158,11,0.3);transition:all 0.2s"><i class="fa-solid fa-bolt" style="margin-right:6px"></i><span data-i18n="btnFener">FENER</span></button>
-        <button id="mpIphoneRefocusBtn" onclick="mpIphoneRefocus()" style="background:linear-gradient(135deg,#0ea5e9,#0284c7);padding:14px 24px;border-radius:40px;color:white;font-weight:800;border:none;cursor:pointer;box-shadow:0 4px 15px rgba(14,165,233,0.3);transition:all 0.2s"><i class="fa-solid fa-crosshairs" style="margin-right:6px"></i>ODAKLA</button>
+        <button id="mpIphoneRefocusBtn" data-ios="1" onclick="mpIphoneRefocus()" style="display:none;background:linear-gradient(135deg,#0ea5e9,#0284c7);padding:14px 24px;border-radius:40px;color:white;font-weight:800;border:none;cursor:pointer;box-shadow:0 4px 15px rgba(14,165,233,0.3);transition:all 0.2s"><i class="fa-solid fa-crosshairs" style="margin-right:6px"></i>ODAKLA</button>
         <button id="closeCameraModalBtn" style="background:linear-gradient(135deg,#ef4444,#dc2626);padding:14px 28px;border-radius:40px;color:white;font-weight:800;border:none;cursor:pointer;box-shadow:0 4px 15px rgba(239,68,68,0.3);transition:all 0.2s"><i class="fa-solid fa-xmark" style="margin-right:6px"></i><span data-i18n="btnKapat">KAPAT</span></button>
         <button onclick="manualBarcodeEntry()" style="background:linear-gradient(135deg,#8b5cf6,#7c3aed);padding:14px 24px;border-radius:40px;color:white;font-weight:800;border:none;cursor:pointer;box-shadow:0 4px 15px rgba(139,92,246,0.3);transition:all 0.2s"><i class="fa-solid fa-keyboard" style="margin-right:6px"></i><span data-i18n="btnElleGir">ELLE GIR</span></button>
     </div>
@@ -419,9 +396,6 @@ body.dark-mode .skt-etiket{background:#1e293b;color:#ffffff;}
     </div>
 </div>
 <div id="productDetailModal" class="modal"><div class="modal-content" id="productDetailContent"></div></div>
-<div id="mpSabahModal" class="modal"><div class="modal-content"><div class="modal-header"><span class="modal-title"><i class="fa-solid fa-calendar-days" style="margin-right:8px"></i>BUGÜN SKT</span><button class="close-modal-btn" onclick="closeMpSabahModal()"><i class="fa-solid fa-xmark"></i></button></div><div id="mpSabahContent"></div></div></div>
-<div id="mpFireModal" class="modal"><div class="modal-content"><div class="modal-header"><span class="modal-title"><i class="fa-solid fa-fire" style="margin-right:8px"></i>FİRE LİSTESİ</span><button class="close-modal-btn" onclick="closeMpFireModal()"><i class="fa-solid fa-xmark"></i></button></div><div id="mpFireContent"></div></div></div>
-<div id="mpIndirimModal" class="modal"><div class="modal-content"><div class="modal-header"><span class="modal-title"><i class="fa-solid fa-percent" style="margin-right:8px"></i>İNDİRİM ETİKETİ</span><button class="close-modal-btn" onclick="closeMpIndirimModal()"><i class="fa-solid fa-xmark"></i></button></div><div id="mpIndirimContent"></div></div></div>
 <div id="productNoteModal" class="modal" style="z-index:2105;">
     <div class="modal-content" style="max-width:520px;">
         <div class="modal-header">
@@ -753,9 +727,6 @@ let currentCameraMode = 'search', currentVideoTrack = null, currentStopScan = nu
 let sayimMap = {}, sayimKameraMode = false;
 let returnToUrgentModal = false;
 let returnToInventoryModal = false;
-let mpHizliDonus = false;
-let mpListeKirli = false;
-let mpDonusScroll = 0;
 let currentDeliveryProductIdx = null;
 let orderMap = {};
 let orderKameraMode = false;
@@ -2400,7 +2371,6 @@ async function loadProducts() {
     await updateUI();
 }
 async function saveProducts() {
-    mpListeKirli = true;
     try {
         await saveProductsToIDB(products);
         await saveMetadata('printQueue', printQueue);
@@ -2595,8 +2565,7 @@ function getProductColorClass(p){
     let d=daysUntilExpiry(p.expiry); 
     if(isNaN(d)) return "expiry-no-date"; 
     if(d<0) return "expiry-expired";
-    if(d===0) return "expiry-today";
-    if(d<=3) return "expiry-critical";
+    if(d<=CRITICAL_DAYS) return "expiry-critical";
     if(d<=7) return "expiry-red"; 
     if(d<=14) return "expiry-yellow"; 
     return "expiry-green"; 
@@ -2821,12 +2790,11 @@ function expiredTag(p){
     if(!p.expiry) return '';
     let d=daysUntilExpiry(p.expiry);
     if(isNaN(d)) return '';
-    if(d<0) return ' <span class="mp-skt-hap-flash-fast" style="background:#b91c1c;color:white;font-weight:900;font-size:0.7rem;padding:3px 9px;border-radius:10px;margin-left:6px;vertical-align:middle;display:inline-block;">'+translateText('SURESI GECTI')+'</span>';
-    if(p.quantity>0 && d===0) return ' <span class="mp-skt-hap-flash-fast" style="background:#dc2626;color:white;font-weight:900;font-size:0.7rem;padding:3px 9px;border-radius:10px;margin-left:6px;vertical-align:middle;display:inline-block;"><i class="fa-solid fa-bolt"></i> '+translateText('BUGUN BITIYOR')+'</span>';
-    if(p.quantity>0 && d===1) return ' <span class="mp-skt-hap-flash" style="background:#ea580c;color:white;font-weight:900;font-size:0.7rem;padding:3px 9px;border-radius:10px;margin-left:6px;vertical-align:middle;display:inline-block;"><i class="fa-solid fa-bolt"></i> '+translateText('YARIN BITIYOR')+'</span>';
-    if(p.quantity>0 && d>=2 && d<=3) return ' <span class="mp-skt-hap-flash" style="background:#b91c1c;color:white;font-weight:900;font-size:0.68rem;padding:3px 9px;border-radius:10px;margin-left:6px;vertical-align:middle;display:inline-block;white-space:nowrap;"><i class="fa-solid fa-bolt"></i> '+d+' '+translateText('gun kaldi')+'</span>';
-    if(p.quantity>0 && d>=4 && d<=5) return ' <span class="mp-skt-hap-flash-med" style="background:#b91c1c;color:white;font-weight:900;font-size:0.68rem;padding:3px 9px;border-radius:10px;margin-left:6px;vertical-align:middle;display:inline-block;white-space:nowrap;"><i class="fa-solid fa-bolt"></i> '+d+' '+translateText('gun kaldi')+'</span>';
-    if(p.quantity>0 && d>=6 && d<=7) return ' <span class="mp-skt-hap-flash-med" style="background:#dc2626;color:white;font-weight:800;font-size:0.68rem;padding:3px 9px;border-radius:10px;margin-left:6px;vertical-align:middle;display:inline-block;white-space:nowrap;">'+d+' '+translateText('gun kaldi')+'</span>';
+    if(d<0) return ' <span style="background:#b91c1c;color:white;font-weight:900;font-size:0.7rem;padding:3px 9px;border-radius:10px;margin-left:6px;vertical-align:middle;">'+translateText('SURESI GECTI')+'</span>';
+    if(p.quantity>0 && d===0) return ' <span class="blink-badge" style="background:#dc2626;"><i class="fa-solid fa-bolt"></i> '+translateText('BUGUN BITIYOR')+'</span>';
+    if(p.quantity>0 && d===1) return ' <span class="blink-badge" style="background:#ea580c;"><i class="fa-solid fa-bolt"></i> '+translateText('YARIN BITIYOR')+'</span>';
+    if(p.quantity>0 && d>=2 && d<=CRITICAL_DAYS) return ' <span class="blink-badge" style="background:#b91c1c;"><i class="fa-solid fa-bolt"></i> '+d+' '+translateText('gun kaldi')+'</span>';
+    if(p.quantity>0 && d>=2 && d<=7) return ' <span style="background:#dc2626;color:white;font-weight:800;font-size:0.68rem;padding:3px 9px;border-radius:10px;margin-left:6px;vertical-align:middle;white-space:nowrap;">'+d+' '+translateText('gun kaldi')+'</span>';
     if(p.quantity>0 && d>=8 && d<=14) return ' <span style="background:#f59e0b;color:white;font-weight:800;font-size:0.68rem;padding:3px 9px;border-radius:10px;margin-left:6px;vertical-align:middle;white-space:nowrap;">'+d+' '+translateText('gun kaldi')+'</span>';
     if(p.quantity>0 && d>14) return ' <span style="background:#16a34a;color:white;font-weight:800;font-size:0.68rem;padding:3px 9px;border-radius:10px;margin-left:6px;vertical-align:middle;white-space:nowrap;">'+d+' '+translateText('gun kaldi')+'</span>';
     return '';
@@ -2927,8 +2895,7 @@ async function startBarcodeScan(video, onDetect){
             ZXing.BarcodeFormat.UPC_A, ZXing.BarcodeFormat.UPC_E,
             ZXing.BarcodeFormat.CODE_128, ZXing.BarcodeFormat.QR_CODE
         ]);
-        // iPhone: bulanik/kucuk barkodlarda daha cok dene (TRY_HARDER).
-        hints.set(ZXing.DecodeHintType.TRY_HARDER, true);
+        if(mpIsIOS()) hints.set(ZXing.DecodeHintType.TRY_HARDER, true);
         let reader=new ZXing.BrowserMultiFormatReader(hints);
         reader.decodeFromVideoElement(video,(result)=>{
             if(result) onDetect(result.getText());
@@ -3002,18 +2969,12 @@ async function applyWidestZoom(track){
     }catch(e){}
 }
 // ==============================================================
-//  MP IPHONE TARAMA DUZELTMESI (2026-12-11)
-//  iOS Safari'de BarcodeDetector yoktur (her zaman ZXing yolu
-//  kullanilir), odak/zoom/fener getCapabilities() ile gelmez ve
-//  iPhone 15 Pro Max'te Safari genelde ultra-genis (0.5x) kamerayi
-//  secer; o kamera yakin barkodlari bulanik/kucuk gosterir.
-//  Bu blok: ZXing'i uygulama acilirken onceden yukler, ana (genis)
-//  arka kamerayi tercih eder ve ODAKLA ile akisi yeniden baslatarak
-//  iOS'ta odak tazeler. Mevcut fonksiyonlara dokunulmaz; Android
-//  davranisi degismez. iOS Safari web uygulamalarina gercek
-//  otomatik odak kontrolu vermedigi icin aninda odak GARANTI
-//  edilemez; bu duzeltme okuma ihtimalini belirgin artirir.
+//  IPHONE KAMERA DUZELTMESI - SADECE iOS'ta calisir (Android'e dokunmaz)
 // ==============================================================
+function mpIsIOS(){
+    try{ return /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform==='MacIntel' && navigator.maxTouchPoints>1); }
+    catch(e){ return false; }
+}
 function mpIphonePreloadZXing(){
     try{
         if(typeof loadZXing!=='function') return;
@@ -3086,34 +3047,50 @@ async function mpIphoneRefocus(){
         showToast('Odak yenilendi');
     }catch(e){ showToast('Odak yenilenemedi'); }
 }
-async function getCameraStream(){
+
+async function mpIphoneGetCameraStream(){
     let savedId = null;
     try{ savedId = localStorage.getItem('marketpro_cameraId'); }catch(e){}
-    // iPhone: once yuksek cozunurluk dene, olmazsa kademeli dus.
     let mpIphoneRes = [
         {width:{ideal:1920}, height:{ideal:1440}, aspectRatio:{ideal:4/3}},
         {width:{ideal:1280}, height:{ideal:960}, aspectRatio:{ideal:4/3}},
         {width:{ideal:1280}, height:{ideal:720}}
     ];
+    function mpIphoneDenied(e){ return e && (e.name==='NotAllowedError' || e.name==='SecurityError' || e.name==='PermissionDeniedError'); }
     let stream = null;
     if(savedId){
-        for(let mpIphoneR of mpIphoneRes){
-            try{ stream = await navigator.mediaDevices.getUserMedia({video:Object.assign({deviceId:{exact:savedId}}, mpIphoneR)}); break; }
-            catch(e){ stream = null; }
+        for(let r of mpIphoneRes){
+            try{ stream = await navigator.mediaDevices.getUserMedia({video:Object.assign({deviceId:{exact:savedId}}, r)}); break; }
+            catch(e){ stream = null; if(mpIphoneDenied(e)) throw e; }
         }
         if(!stream){ try{ localStorage.removeItem('marketpro_cameraId'); }catch(e2){} }
     }
     if(!stream){
-        for(let mpIphoneR of mpIphoneRes){
-            try{ stream = await navigator.mediaDevices.getUserMedia({video:Object.assign({facingMode:"environment"}, mpIphoneR)}); break; }
-            catch(e){ stream = null; }
+        for(let r of mpIphoneRes){
+            try{ stream = await navigator.mediaDevices.getUserMedia({video:Object.assign({facingMode:"environment"}, r)}); break; }
+            catch(e){ stream = null; if(mpIphoneDenied(e)) throw e; }
         }
     }
     if(!stream){ stream = await navigator.mediaDevices.getUserMedia({video:{facingMode:"environment"}}); }
-    // iPhone: henuz elle kamera secilmemisse ana (genis) arka kamerayi tercih et.
-    // KAMERA dugmesiyle secim yapildiysa (savedId varsa) o secime dokunma.
     if(!savedId){
-        try{ let mpIphonePicked = await mpIphonePickMainCamera(stream); if(mpIphonePicked) stream = mpIphonePicked; }catch(e){}
+        try{ let picked = await mpIphonePickMainCamera(stream); if(picked) stream = picked; }catch(e){}
+    }
+    await applyWidestZoom(stream.getVideoTracks()[0]);
+    return stream;
+}
+async function getCameraStream(){
+    if(mpIsIOS()) return mpIphoneGetCameraStream();
+    let savedId = null;
+    try{ savedId = localStorage.getItem('marketpro_cameraId'); }catch(e){}
+    let base = {width:{ideal:1280}, height:{ideal:960}, aspectRatio:{ideal:4/3}};
+    let stream = null;
+    if(savedId){
+        try{ stream = await navigator.mediaDevices.getUserMedia({video:Object.assign({deviceId:{exact:savedId}}, base)}); }
+        catch(e){ try{ localStorage.removeItem('marketpro_cameraId'); }catch(e2){} stream=null; }
+    }
+    if(!stream){
+        try{ stream = await navigator.mediaDevices.getUserMedia({video:Object.assign({facingMode:"environment"}, base)}); }
+        catch(e){ stream = await navigator.mediaDevices.getUserMedia({video:{facingMode:"environment", width:{ideal:1280}, height:{ideal:720}}}); }
     }
     await applyWidestZoom(stream.getVideoTracks()[0]);
     return stream;
@@ -3429,26 +3406,7 @@ function viewCompanyProducts(name){
 }
 function closeInventoryModal(){ document.getElementById("inventoryModal").style.display="none"; companyFilter=null; }
 
-// MP-SKT: envanter satirindaki renkli SKT hapi (acik + koyu modda da okunur).
-function mpSktHap(mpSktP){
-    // MP-SKT: 1-7 gun kirmizi (1 gune yaklastikca koyu), 8-14 sari, 14+ yesil.
-    let mpSktBase = 'font-weight:800;font-size:0.68rem;padding:3px 9px;border-radius:10px;white-space:nowrap;flex-shrink:0;';
-    if(!mpSktP || !mpSktP.expiry) return '<span style="background:#64748b;color:white;' + mpSktBase + '">SKT yok</span>';
-    let mpSktD = daysUntilExpiry(mpSktP.expiry);
-    if(isNaN(mpSktD)) return '<span style="background:#64748b;color:white;' + mpSktBase + '">SKT yok</span>';
-    let mpSktBg = '#10b981', mpSktTx = 'white', mpSktTxt = mpSktD + ' gün', mpSktCls = '';
-    if(mpSktD < 0 || mpSktD === 0) mpSktCls = 'mp-skt-hap-flash-fast'; else if(mpSktD <= 3) mpSktCls = 'mp-skt-hap-flash'; else if(mpSktD <= 7) mpSktCls = 'mp-skt-hap-flash-med';
-    if(mpSktD < 0){ mpSktBg = '#7f1d1d'; mpSktTxt = 'GEÇTİ'; }
-    else if(mpSktD === 0){ mpSktBg = '#7f1d1d'; mpSktTxt = 'SON GÜN'; }
-    else if(mpSktD === 1){ mpSktBg = '#b91c1c'; }
-    else if(mpSktD <= 3){ mpSktBg = '#dc2626'; }
-    else if(mpSktD <= 5){ mpSktBg = '#ef4444'; }
-    else if(mpSktD <= 7){ mpSktBg = '#f87171'; }
-    else if(mpSktD <= 14){ mpSktBg = '#eab308'; mpSktTx = '#713f12'; }
-    return '<span class="' + mpSktCls + '" style="background:' + mpSktBg + ';color:' + mpSktTx + ';' + mpSktBase + '">' + mpSktTxt + '</span>';
-}
 function renderInventoryList(){ 
-    let mpHizli = mpHizliDonus; mpHizliDonus = false; mpListeKirli = false;
     let baseList = (companyFilter ? products.filter(p=>p.company===companyFilter) : products).filter(p=>!p.archived);
     let statsEl=document.getElementById("inventoryStats"); 
     if(statsEl){ 
@@ -3476,7 +3434,6 @@ function renderInventoryList(){
     if (inventoryFilterMode === 'all') {
         const colorPriority = {
             'expiry-expired': 0,
-            'expiry-today': 0,
             'expiry-critical': 0.5,
             'expiry-red': 1,
             'expiry-yellow': 2,
@@ -3512,22 +3469,21 @@ function renderInventoryList(){
         let idx=products.findIndex(pr=>pr.id===p.id),cc=getProductColorClass(p);
         if(angebotMultiMode){
             let checked = angebotMultiSelected.includes(p.id);
-            return `<div class="envanter-item ${cc}${mpHizli?' mp-hizli-row':''}" style="${mpHizli?'':'animation-delay:'+Math.min(index*0.02,0.3)+'s;'}${checked?'box-shadow:0 0 0 2px #8b5cf6;':''}"><div class="product-name-item" onclick="toggleAngebotSelect(${p.id})" style="display:flex;align-items:center;gap:8px;"><i class="fa-solid ${checked?'fa-square-check':'fa-square'}" style="color:#8b5cf6;flex-shrink:0;"></i>${getCategoryBadge(p.category)}${escapeHtml(p.name)} <span style="color:var(--text-secondary);font-weight:600">(${p.quantity})</span>${expiredTag(p)}</div></div>`;
+            return `<div class="envanter-item ${cc}" style="animation-delay:${Math.min(index*0.02,0.3)}s;${checked?'box-shadow:0 0 0 2px #8b5cf6;':''}"><div class="product-name-item" onclick="toggleAngebotSelect(${p.id})" style="display:flex;align-items:center;gap:8px;"><i class="fa-solid ${checked?'fa-square-check':'fa-square'}" style="color:#8b5cf6;flex-shrink:0;"></i>${getCategoryBadge(p.category)}${escapeHtml(p.name)} <span style="color:var(--text-secondary);font-weight:600">(${p.quantity})</span>${expiredTag(p)}</div></div>`;
         }
-        return `<div class="envanter-item ${cc}${mpHizli?' mp-hizli-row':''}" style="${mpHizli?'':'animation-delay:'+Math.min(index*0.02,0.3)+'s'}"><div class="product-name-item" onclick="returnToInventoryModal=true;document.getElementById('inventoryModal').style.display='none';openProductDetailModal(${idx})" style="display:flex;flex-direction:column;gap:4px;"><div style="display:flex;align-items:flex-start;gap:8px;">${getCategoryBadge(p.category)}<span style="flex:1;min-width:0;word-break:break-word;line-height:1.35;">${escapeHtml(p.name)}</span><span style="color:var(--text-secondary);font-weight:600;white-space:nowrap;flex-shrink:0;">(${p.quantity})</span></div><div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">${mpSktHap(p)}${cc==='expiry-today'?'<span class="blink-badge" style="background:#7f1d1d;animation:none;">⚠ SON GÜN</span>':cc==='expiry-expired'?'<span class="blink-badge" style="background:#7f1d1d;animation:none;">⚠ GEÇTİ</span>':''}${p.note&&p.note.trim()?`<i class="fa-regular fa-note-sticky" title="${t('noteTitle')}" style="margin-left:6px;color:#0284c7;font-size:0.82rem;flex-shrink:0;"></i>`:''}</div></div><div class="envanter-item-actions"><button onclick="quickAdjustOrder(${idx},1)" style="background:linear-gradient(135deg,#8b5cf6,#7c3aed);">Spr +</button><button onclick="quickAdjustOrder(${idx},-1)" style="background:linear-gradient(135deg,#a78bfa,#8b5cf6);">Spr -</button><button class="btn-add-queue-list" onclick="addToPrintQueue(products[${idx}])"><i class="fa-solid fa-tag" style="margin-right:3px;font-size:0.6rem"></i>${t('lblEtiket')}</button></div></div>`;
+        return `<div class="envanter-item ${cc}" style="animation-delay:${Math.min(index*0.02,0.3)}s"><div class="product-name-item" onclick="returnToInventoryModal=true;document.getElementById('inventoryModal').style.display='none';openProductDetailModal(${idx})">${getCategoryBadge(p.category)}${escapeHtml(p.name)} <span style="color:var(--text-secondary);font-weight:600">(${p.quantity})</span>${expiredTag(p)}${p.note&&p.note.trim()?`<i class="fa-regular fa-note-sticky" title="${t('noteTitle')}" style="margin-left:6px;color:#0284c7;font-size:0.82rem;"></i>`:''}</div><div class="envanter-item-actions"><button onclick="quickAdjustOrder(${idx},1)" style="background:linear-gradient(135deg,#8b5cf6,#7c3aed);">Spr +</button><button onclick="quickAdjustOrder(${idx},-1)" style="background:linear-gradient(135deg,#a78bfa,#8b5cf6);">Spr -</button><button class="btn-add-queue-list" onclick="addToPrintQueue(products[${idx}])"><i class="fa-solid fa-tag" style="margin-right:3px;font-size:0.6rem"></i>${t('lblEtiket')}</button></div></div>`;
     }).join('');
 }
 function setInventoryFilter(mode){ inventoryFilterMode=mode; renderInventoryList(); }
 
 function openProductDetailModal(idx){
-    let mpListEl=document.getElementById('modalProductList'); if(mpListEl) mpDonusScroll=mpListEl.scrollTop;
     let p=products[idx];currentEditingProductId=idx;let color=getProductColorClass(p);
     let modal=document.getElementById("productDetailModal"),content=document.getElementById("productDetailContent");
     let codeBlockHtml = p.labelType==='qr'
         ? `<div style="margin:12px auto 2px;width:130px;height:130px;background:white;border-radius:10px;padding:4px;box-sizing:border-box;box-shadow:0 2px 8px rgba(0,0,0,0.08);">${buildQrSvgString(p.barcode, 122)}</div>`
         : `<div style="margin:12px auto 2px;max-width:210px;background:white;border-radius:14px;padding:8px 10px 4px;box-shadow:0 2px 8px rgba(0,0,0,0.08);"><svg id="detailBarcodeSvg" style="width:100%;height:auto;display:block;"></svg></div>`;
     let imageBlockHtml = `<div class="skt-badge-wrap"><button onclick="openQuickExpiryModal(${idx})" class="skt-badge"><i class="fa-solid fa-calendar-days"></i><span>${t('btnSktDegistir')}</span></button>${p.image?`<img src="${p.image}" class="detail-image" onerror="this.outerHTML='<div onclick=&quot;addImageToCurrentProduct(\\'gallery\\')&quot; style=&quot;cursor:pointer;margin:14px auto;padding:14px;border-radius:20px;background:rgba(239,68,68,0.12);color:#dc2626;font-weight:700;font-size:0.85rem;text-align:center&quot;><i class=&quot;fa-solid fa-image&quot; style=&quot;margin-right:6px&quot;></i>'+translateText('Resim bozuk, tekrar ekleyin')+'</div>';">`:getNoImagePlaceholder(p.category)}</div>`;
-    content.innerHTML=`<div class="modal-header"><span class="modal-title"><i class="fa-solid fa-file-lines" style="margin-right:8px"></i>${t('titleUrunDetayi')}</span><button class="close-modal-btn" onclick="closeProductDetailModal()"><i class="fa-solid fa-xmark"></i></button></div><div class="product-detail-card ${color}">${imageBlockHtml}<div style="margin-top:8px;"><strong class="detail-urun-adi" style="font-size:1.1rem;color:var(--product-name-color);">${escapeHtml(p.name)}</strong> ${getCategoryEmoji(p.category)}${codeBlockHtml}<div style="text-align:center;font-weight:900;font-size:0.9rem;letter-spacing:1.5px;color:#1e293b;margin-bottom:8px;">${p.barcode}</div><div id="detailQrLinks" style="margin-bottom:6px;">${buildDetailQrLinksHtml(idx)}</div><div style="color:#475569;margin-top:6px;font-size:0.9rem;line-height:1.6;"><div class="result-price">${p.price.toFixed(2)} €</div>${t('lblStok')}: <span style="font-weight:700">${p.quantity}</span><br><span style="color:#ef4444;font-weight:900;font-size:1.05rem;"><span class="skt-etiket">${t('lblSkt')}:</span> ${formatDateDMY(p.expiry)}</span>${expiredTag(p)}${getLastDeliverySummary(p)}</div>${p.company?`<button onclick="returnToUrgentModal=false;returnToInventoryModal=false;closeProductDetailModal();viewCompanyProducts('${escapeJsString(p.company)}')" style="margin-top:10px;background:rgba(30,41,59,0.08);border:1px solid rgba(30,41,59,0.15);border-radius:30px;padding:8px 16px;color:#1e293b;font-weight:800;font-size:0.85rem;cursor:pointer;"><i class="fa-solid fa-building" style="margin-right:6px"></i>${escapeHtml(p.company)}</button>`:''}</div></div><div class="detail-actions"><div class="button-row"><button onclick="deleteCurrentProduct()" style="background:linear-gradient(135deg,#ef4444,#dc2626);"><i class="fa-solid fa-trash" style="margin-right:4px"></i>SIL</button><button onclick="openEditProductModal(${idx},{type:'detail'})" style="background:linear-gradient(135deg,#f59e0b,#d97706);"><i class="fa-solid fa-pen" style="margin-right:4px"></i>${t('btnDuzenle')}</button></div><div class="button-row"><button onclick="quickAdjustOrder(${idx},1)" style="background:linear-gradient(135deg,#8b5cf6,#7c3aed);">Spr +</button><button onclick="quickAdjustOrder(${idx},-1)" style="background:linear-gradient(135deg,#a78bfa,#8b5cf6);">Spr -</button></div><div class="button-row"><button onclick="sellProduct(products[${idx}],${idx})" style="background:linear-gradient(135deg,#f97316,#ea580c);"><i class="fa-solid fa-cart-shopping" style="margin-right:4px"></i>${t('btnSatildi')}</button><button onclick="addImageToCurrentProduct('gallery')" style="background:linear-gradient(135deg,#8b5cf6,#7c3aed);"><i class="fa-solid fa-images" style="margin-right:4px"></i>${t('btnGaleri')}</button></div><div class="button-row"><button onclick="addImageToCurrentProduct('camera')" style="background:linear-gradient(135deg,#06b6d4,#0891b2);"><i class="fa-solid fa-camera" style="margin-right:4px"></i>${t('btnKamera')}</button><button onclick="openGoogleSearchForCurrent()" style="background:linear-gradient(135deg,#ec4899,#db2777);"><i class="fa-solid fa-magnifying-glass" style="margin-right:4px"></i>${t('btnInternet')}</button></div><div class="button-row"><button onclick="addToPrintQueue(products[${idx}])" style="background:linear-gradient(135deg,#f59e0b,#d97706);"><i class="fa-solid fa-tag" style="margin-right:4px"></i>${t('btnEtiketEkle')}</button><button onclick="openPriceHistoryModal(${idx})" style="background:linear-gradient(135deg,#0ea5e9,#0284c7);"><i class="fa-solid fa-chart-line" style="margin-right:4px"></i>${t('btnFiyatGecmisi')}</button></div><div class="button-row"><button onclick="openCompanyHistoryModal(${idx})" style="background:linear-gradient(135deg,#64748b,#475569);"><i class="fa-solid fa-clock-rotate-left" style="margin-right:4px"></i>${t('btnFirmaGecmisi')}</button><button onclick="openDeliveryHistoryModal(${idx})" style="background:linear-gradient(135deg,#10b981,#059669);"><i class="fa-solid fa-truck" style="margin-right:4px"></i>${t('btnTeslimatGecmisi')}</button></div><button class="full-width-btn" onclick="openAngebotFlow([${idx}])" style="background:linear-gradient(135deg,#8b5cf6,#7c3aed)!important;margin-top:0;"><i class="fa-solid fa-percent" style="margin-right:6px"></i>${t('btnAngebotHazirla')}</button><button class="full-width-btn" onclick="mpFireAsk(${idx})" style="background:linear-gradient(135deg,#ef4444,#b91c1c)!important;margin-top:0;"><i class="fa-solid fa-fire" style="margin-right:6px"></i>FİREYE AT</button><div class="button-row"><button onclick="mpIndirimSec(${idx},20)" style="background:linear-gradient(135deg,#f59e0b,#d97706);">%20 İNDİRİM</button><button onclick="mpIndirimSec(${idx},50)" style="background:linear-gradient(135deg,#ef4444,#dc2626);">%50 İNDİRİM</button></div><button class="full-width-btn" onclick="openProductNoteModal(${idx})" style="background:linear-gradient(135deg,#06b6d4,#0284c7)!important;margin-top:0;"><i class="fa-regular fa-note-sticky" style="margin-right:7px"></i>${t('noteTitle')}${p.note&&p.note.trim()?` <i class="fa-solid fa-circle-check" style="margin-left:5px;font-size:0.8rem;"></i>`:''}</button><div id="editFields" style="display:none;margin-top:14px;"></div></div>`;
+    content.innerHTML=`<div class="modal-header"><span class="modal-title"><i class="fa-solid fa-file-lines" style="margin-right:8px"></i>${t('titleUrunDetayi')}</span><button class="close-modal-btn" onclick="closeProductDetailModal()"><i class="fa-solid fa-xmark"></i></button></div><div class="product-detail-card ${color}">${imageBlockHtml}<div style="margin-top:8px;"><strong class="detail-urun-adi" style="font-size:1.1rem;color:var(--product-name-color);">${escapeHtml(p.name)}</strong> ${getCategoryEmoji(p.category)}${codeBlockHtml}<div style="text-align:center;font-weight:900;font-size:0.9rem;letter-spacing:1.5px;color:#1e293b;margin-bottom:8px;">${p.barcode}</div><div id="detailQrLinks" style="margin-bottom:6px;">${buildDetailQrLinksHtml(idx)}</div><div style="color:#475569;margin-top:6px;font-size:0.9rem;line-height:1.6;"><div class="result-price">${p.price.toFixed(2)} €</div>${t('lblStok')}: <span style="font-weight:700">${p.quantity}</span><br><span style="color:#ef4444;font-weight:900;font-size:1.05rem;"><span class="skt-etiket">${t('lblSkt')}:</span> ${formatDateDMY(p.expiry)}</span>${expiredTag(p)}${getLastDeliverySummary(p)}</div>${p.company?`<button onclick="returnToUrgentModal=false;returnToInventoryModal=false;closeProductDetailModal();viewCompanyProducts('${escapeJsString(p.company)}')" style="margin-top:10px;background:rgba(30,41,59,0.08);border:1px solid rgba(30,41,59,0.15);border-radius:30px;padding:8px 16px;color:#1e293b;font-weight:800;font-size:0.85rem;cursor:pointer;"><i class="fa-solid fa-building" style="margin-right:6px"></i>${escapeHtml(p.company)}</button>`:''}</div></div><div class="detail-actions"><div class="button-row"><button onclick="deleteCurrentProduct()" style="background:linear-gradient(135deg,#ef4444,#dc2626);"><i class="fa-solid fa-trash" style="margin-right:4px"></i>SIL</button><button onclick="openEditProductModal(${idx},{type:'detail'})" style="background:linear-gradient(135deg,#f59e0b,#d97706);"><i class="fa-solid fa-pen" style="margin-right:4px"></i>${t('btnDuzenle')}</button></div><div class="button-row"><button onclick="quickAdjustOrder(${idx},1)" style="background:linear-gradient(135deg,#8b5cf6,#7c3aed);">Spr +</button><button onclick="quickAdjustOrder(${idx},-1)" style="background:linear-gradient(135deg,#a78bfa,#8b5cf6);">Spr -</button></div><div class="button-row"><button onclick="sellProduct(products[${idx}],${idx})" style="background:linear-gradient(135deg,#f97316,#ea580c);"><i class="fa-solid fa-cart-shopping" style="margin-right:4px"></i>${t('btnSatildi')}</button><button onclick="addImageToCurrentProduct('gallery')" style="background:linear-gradient(135deg,#8b5cf6,#7c3aed);"><i class="fa-solid fa-images" style="margin-right:4px"></i>${t('btnGaleri')}</button></div><div class="button-row"><button onclick="addImageToCurrentProduct('camera')" style="background:linear-gradient(135deg,#06b6d4,#0891b2);"><i class="fa-solid fa-camera" style="margin-right:4px"></i>${t('btnKamera')}</button><button onclick="openGoogleSearchForCurrent()" style="background:linear-gradient(135deg,#ec4899,#db2777);"><i class="fa-solid fa-magnifying-glass" style="margin-right:4px"></i>${t('btnInternet')}</button></div><div class="button-row"><button onclick="addToPrintQueue(products[${idx}])" style="background:linear-gradient(135deg,#f59e0b,#d97706);"><i class="fa-solid fa-tag" style="margin-right:4px"></i>${t('btnEtiketEkle')}</button><button onclick="openPriceHistoryModal(${idx})" style="background:linear-gradient(135deg,#0ea5e9,#0284c7);"><i class="fa-solid fa-chart-line" style="margin-right:4px"></i>${t('btnFiyatGecmisi')}</button></div><div class="button-row"><button onclick="openCompanyHistoryModal(${idx})" style="background:linear-gradient(135deg,#64748b,#475569);"><i class="fa-solid fa-clock-rotate-left" style="margin-right:4px"></i>${t('btnFirmaGecmisi')}</button><button onclick="openDeliveryHistoryModal(${idx})" style="background:linear-gradient(135deg,#10b981,#059669);"><i class="fa-solid fa-truck" style="margin-right:4px"></i>${t('btnTeslimatGecmisi')}</button></div><button class="full-width-btn" onclick="openAngebotFlow([${idx}])" style="background:linear-gradient(135deg,#8b5cf6,#7c3aed)!important;margin-top:0;"><i class="fa-solid fa-percent" style="margin-right:6px"></i>${t('btnAngebotHazirla')}</button><button class="full-width-btn" onclick="openProductNoteModal(${idx})" style="background:linear-gradient(135deg,#06b6d4,#0284c7)!important;margin-top:0;"><i class="fa-regular fa-note-sticky" style="margin-right:7px"></i>${t('noteTitle')}${p.note&&p.note.trim()?` <i class="fa-solid fa-circle-check" style="margin-left:5px;font-size:0.8rem;"></i>`:''}</button><div id="editFields" style="display:none;margin-top:14px;"></div></div>`;
     modal.style.display="flex";
     setTimeout(()=>{
         if(p.labelType!=='qr'){
@@ -3601,18 +3557,8 @@ function closeProductDetailModal(){
     }
     if(returnToInventoryModal){
         returnToInventoryModal=false;
-        let mpInv=document.getElementById("inventoryModal");
-        mpInv.classList.add("mp-hizli");
-        mpInv.style.display="flex";
-        if(mpListeKirli){
-            mpHizliDonus=true;
-            renderInventoryList();
-        } else {
-            mpHizliDonus=false;
-        }
-        let mpList=document.getElementById("modalProductList");
-        if(mpList) mpList.scrollTop=mpDonusScroll;
-        setTimeout(()=>{mpInv.classList.remove("mp-hizli");},100);
+        document.getElementById("inventoryModal").style.display="flex";
+        renderInventoryList();
     }
 }
 // ==============================================================
@@ -4724,15 +4670,15 @@ function buildUrgentItemHtml(p, d){
     let idx = products.findIndex(x=>x.id===p.id);
     let dayBadge;
     if(d<0){
-        dayBadge = `<span class="mp-skt-hap-flash-fast" style="background:#b91c1c;color:white;font-weight:900;font-size:0.68rem;padding:3px 9px;border-radius:10px;margin-left:6px;display:inline-block;vertical-align:middle;">${translateText(`${Math.abs(d)} gun once bitti`)}</span>`;
+        dayBadge = `<span style="background:#b91c1c;color:white;font-weight:900;font-size:0.68rem;padding:3px 9px;border-radius:10px;margin-left:6px;display:inline-block;vertical-align:middle;">${translateText(`${Math.abs(d)} gun once bitti`)}</span>`;
     } else if(d===0){
-        dayBadge = `<span class="mp-skt-hap-flash-fast" style="background:#dc2626;color:white;font-weight:900;font-size:0.68rem;padding:3px 9px;border-radius:10px;margin-left:6px;display:inline-block;vertical-align:middle;"><i class="fa-solid fa-bolt"></i> ${translateText('BUGUN BITIYOR')}</span>`;
+        dayBadge = `<span class="blink-badge" style="background:#dc2626;"><i class="fa-solid fa-bolt"></i> ${translateText('BUGUN BITIYOR')}</span>`;
     } else if(d===1){
-        dayBadge = `<span class="mp-skt-hap-flash" style="background:#ea580c;color:white;font-weight:900;font-size:0.68rem;padding:3px 9px;border-radius:10px;margin-left:6px;display:inline-block;vertical-align:middle;"><i class="fa-solid fa-bolt"></i> ${translateText('YARIN BITIYOR')}</span>`;
-    } else if(d<=3){
-        dayBadge = `<span class="mp-skt-hap-flash" style="background:#b91c1c;color:white;font-weight:900;font-size:0.68rem;padding:3px 9px;border-radius:10px;margin-left:6px;display:inline-block;vertical-align:middle;"><i class="fa-solid fa-bolt"></i> ${d} ${translateText('gun kaldi')}</span>`;
+        dayBadge = `<span class="blink-badge" style="background:#ea580c;"><i class="fa-solid fa-bolt"></i> ${translateText('YARIN BITIYOR')}</span>`;
+    } else if(d<=CRITICAL_DAYS){
+        dayBadge = `<span class="blink-badge" style="background:#b91c1c;"><i class="fa-solid fa-bolt"></i> ${d} ${translateText('gun kaldi')}</span>`;
     } else {
-        dayBadge = `<span class="mp-skt-hap-flash-med" style="background:#f59e0b;color:white;font-weight:800;font-size:0.68rem;padding:3px 9px;border-radius:10px;margin-left:6px;display:inline-block;vertical-align:middle;">${translateText(`${d} gun kaldi`)}</span>`;
+        dayBadge = `<span style="background:#f59e0b;color:white;font-weight:800;font-size:0.68rem;padding:3px 9px;border-radius:10px;margin-left:6px;display:inline-block;vertical-align:middle;">${translateText(`${d} gun kaldi`)}</span>`;
     }
     return `<div class="${cl}" style="border-radius:28px;padding:14px;margin-bottom:12px;border:1px solid rgba(255,255,255,0.05);cursor:pointer;" onclick="returnToUrgentModal=true;document.getElementById('urgentModal').style.display='none';openProductDetailModal(${idx})"><strong style="font-size:1rem;">${escapeHtml(p.name)}</strong><div style="color:#475569;margin-top:4px;font-size:0.85rem;font-weight:600;">${t('lblSkt')}: ${formatDateDMY(p.expiry)}${dayBadge}<br>${t('lblStok')}: ${p.quantity}</div></div>`;
 }
@@ -4779,7 +4725,7 @@ async function openCameraModal(mode){
         await video.play();
         forceContinuousFocus(currentVideoTrack);
         attachTapToFocus(video, ()=>currentVideoTrack);
-        status.innerHTML='<i class="fa-solid fa-barcode" style="margin-right:6px"></i>BARKOD / QR KODU CERCEVEYE GETIR (odaklamak icin ekrana dokun)... / Barkodu 15-20 cm uzakta tut';
+        status.innerHTML='<i class="fa-solid fa-barcode" style="margin-right:6px"></i>BARKOD / QR KODU CERCEVEYE GETIR (odaklamak icin ekrana dokun)...';
         let scanCounts={}, locked=false;
         currentStopScan = await startBarcodeScan(video, code=>{
             if(locked) return;
@@ -5482,32 +5428,9 @@ function showAddFormForBarcode(barcode){
     let exCompany=existing?(existing.company||''):'';
     let exCatOptions = buildCategoryOptions(existing&&existing.category);
     let headerText = existing ? `<i class="fa-solid fa-triangle-exclamation" style="margin-right:8px;color:#f59e0b"></i>${t('headerUrunZatenKayitli')}` : `<i class="fa-solid fa-plus" style="margin-right:8px;color:#3b82f6"></i>${t('headerYeniUrun')}`;
-    c.innerHTML=`<div><strong style="display:block;margin-bottom:12px;font-size:1.1rem;">${headerText}</strong><input id="addBarcode" value="${barcode}" placeholder="${t('phBarkod')}">${buildCustomDatePicker('addExpiry')}<input id="addName" value="${exName}" placeholder="${t('phUrunAdiMax')}" maxlength="35"><div id="mpIsimOneri" style="font-size:0.75rem;color:var(--text-secondary);font-weight:600;margin-top:2px;"></div><select id="addCompany">${buildCompanyOptions(exCompany)}</select><input id="addPrice" value="${exPrice}" placeholder="${t('phFiyatAuto')}"><input id="addCost" value="${exCost}" placeholder="${t('phMaliyetAuto')}"><div id="addProfitBox" class="profit-box" style="display:none"></div><select id="addCategory">${exCatOptions}</select><input id="addQuantity" value="${exQty}" placeholder="${t('phStok')}" type="number"><div class="image-buttons-group"><button onclick="openGoogleSearchForAdd()" style="background:linear-gradient(135deg,#10b981,#059669);flex:unset;width:100%;"><i class="fa-solid fa-magnifying-glass" style="margin-right:6px"></i>${t('btnInternetGorsel')}</button></div><div class="image-buttons-group"><button onclick="captureImageForAdd('gallery')"><i class="fa-solid fa-images" style="margin-right:4px"></i>${t('btnGaleri')}</button><button onclick="captureImageForAdd('camera')"><i class="fa-solid fa-camera" style="margin-right:4px"></i>${t('btnKamera')}</button></div><div class="edit-form-buttons"><button class="btn-save" onclick="saveNewProduct()"><i class="fa-solid fa-floppy-disk" style="margin-right:6px"></i>${t('btnKaydet')}</button><button class="btn-cancel" onclick="closeAddForm()">${t('btnIptal')}</button></div></div>`;
+    c.innerHTML=`<div><strong style="display:block;margin-bottom:12px;font-size:1.1rem;">${headerText}</strong><input id="addBarcode" value="${barcode}" placeholder="${t('phBarkod')}">${buildCustomDatePicker('addExpiry')}<input id="addName" value="${exName}" placeholder="${t('phUrunAdiMax')}" maxlength="35"><select id="addCompany">${buildCompanyOptions(exCompany)}</select><input id="addPrice" value="${exPrice}" placeholder="${t('phFiyatAuto')}"><input id="addCost" value="${exCost}" placeholder="${t('phMaliyetAuto')}"><div id="addProfitBox" class="profit-box" style="display:none"></div><select id="addCategory">${exCatOptions}</select><input id="addQuantity" value="${exQty}" placeholder="${t('phStok')}" type="number"><div class="image-buttons-group"><button onclick="openGoogleSearchForAdd()" style="background:linear-gradient(135deg,#10b981,#059669);flex:unset;width:100%;"><i class="fa-solid fa-magnifying-glass" style="margin-right:6px"></i>${t('btnInternetGorsel')}</button></div><div class="image-buttons-group"><button onclick="captureImageForAdd('gallery')"><i class="fa-solid fa-images" style="margin-right:4px"></i>${t('btnGaleri')}</button><button onclick="captureImageForAdd('camera')"><i class="fa-solid fa-camera" style="margin-right:4px"></i>${t('btnKamera')}</button></div><div class="edit-form-buttons"><button class="btn-save" onclick="saveNewProduct()"><i class="fa-solid fa-floppy-disk" style="margin-right:6px"></i>${t('btnKaydet')}</button><button class="btn-cancel" onclick="closeAddForm()">${t('btnIptal')}</button></div></div>`;
     populateCustomDatePicker('addExpiry', exExpiry);
     setupPriceFields('addCost','addPrice','addProfitBox');
-    if(!existing){ mpIsimOner(barcode); }
-}
-// MP-ISIM: bilinmeyen barkodda Open Food Facts'ten isim onerisi.
-// Ag yoksa / zaman asimi / isim yoksa hicbir sey yapmaz, form aynen kalir.
-async function mpIsimOner(mpIsimBarcode){
-    try{
-        let mpIsimCtrl = new AbortController();
-        let mpIsimTimer = setTimeout(function(){ try{ mpIsimCtrl.abort(); }catch(e){} }, 4000);
-        let mpIsimRes = await fetch('https://world.openfoodfacts.org/api/v0/product/' + encodeURIComponent(mpIsimBarcode) + '.json', {signal: mpIsimCtrl.signal});
-        clearTimeout(mpIsimTimer);
-        if(!mpIsimRes || !mpIsimRes.ok) return;
-        let mpIsimData = await mpIsimRes.json();
-        if(!mpIsimData || mpIsimData.status !== 1 || !mpIsimData.product) return;
-        let mpIsimPr = mpIsimData.product;
-        let mpIsimName = String(mpIsimPr.product_name_tr || mpIsimPr.product_name_de || mpIsimPr.product_name || '').trim();
-        if(!mpIsimName) return;
-        let mpIsimInput = document.getElementById('addName');
-        if(!mpIsimInput) return;
-        if(mpIsimInput.value && mpIsimInput.value.trim()) return;
-        mpIsimInput.value = mpIsimName.toUpperCase().slice(0, 35);
-        let mpIsimNote = document.getElementById('mpIsimOneri');
-        if(mpIsimNote){ mpIsimNote.textContent = 'İnternetten öneri: ' + mpIsimName + ' — yanlışsa düzelt'; }
-    }catch(e){ /* cevirimdisi / zaman asimi: form aynen kalir */ }
 }
 async function saveNewProduct(){
     let barcode=normBarcode(document.getElementById("addBarcode").value),
@@ -5586,7 +5509,7 @@ function showResult(p){
             <div class="button-row"><button onclick="addImageToResult('camera')" style="background:linear-gradient(135deg,#06b6d4,#0891b2);"><i class="fa-solid fa-camera" style="margin-right:4px"></i>${t('btnKamera')}</button><button onclick="openGoogleSearchForResult()" style="background:linear-gradient(135deg,#ec4899,#db2777);"><i class="fa-solid fa-magnifying-glass" style="margin-right:4px"></i>${t('btnInternet')}</button></div>
             <div class="button-row"><button onclick="addToPrintQueue(products[${idx}])" style="background:linear-gradient(135deg,#f59e0b,#d97706);"><i class="fa-solid fa-tag" style="margin-right:4px"></i>${t('btnEtiketEkle')}</button><button onclick="openPriceHistoryModal(${idx})" style="background:linear-gradient(135deg,#0ea5e9,#0284c7);"><i class="fa-solid fa-chart-line" style="margin-right:4px"></i>${t('btnFiyatGecmisi')}</button></div>
             <div class="button-row"><button onclick="openCompanyHistoryModal(${idx})" style="background:linear-gradient(135deg,#64748b,#475569);"><i class="fa-solid fa-clock-rotate-left" style="margin-right:4px"></i>${t('btnFirmaGecmisi')}</button><button onclick="openDeliveryHistoryModal(${idx})" style="background:linear-gradient(135deg,#10b981,#059669);"><i class="fa-solid fa-truck" style="margin-right:4px"></i>${t('btnTeslimatGecmisi')}</button></div>
-            <button class="full-width-btn" onclick="openAngebotFlow([${idx}])" style="background:linear-gradient(135deg,#8b5cf6,#7c3aed)!important;margin-top:0;"><i class="fa-solid fa-percent" style="margin-right:6px"></i>${t('btnAngebotHazirla')}</button><button class="full-width-btn" onclick="mpFireAsk(${idx})" style="background:linear-gradient(135deg,#ef4444,#b91c1c)!important;margin-top:0;"><i class="fa-solid fa-fire" style="margin-right:6px"></i>FİREYE AT</button><div class="button-row"><button onclick="mpIndirimSec(${idx},20)" style="background:linear-gradient(135deg,#f59e0b,#d97706);">%20 İNDİRİM</button><button onclick="mpIndirimSec(${idx},50)" style="background:linear-gradient(135deg,#ef4444,#dc2626);">%50 İNDİRİM</button></div>
+            <button class="full-width-btn" onclick="openAngebotFlow([${idx}])" style="background:linear-gradient(135deg,#8b5cf6,#7c3aed)!important;margin-top:0;"><i class="fa-solid fa-percent" style="margin-right:6px"></i>${t('btnAngebotHazirla')}</button>
         </div>
     `;
     try{ if(p.labelType!=='qr'){ JsBarcode("#resultBarcodeSvg", p.barcode, {format:"CODE128", width:1.6, height:28, displayValue:true, fontSize:12, margin:2}); fitBarcodeSvg('resultBarcodeSvg'); } }catch(e){}
@@ -5953,9 +5876,7 @@ function closeDrawer(){
 
 async function backupData(){
     try{
-        let mpFireBackupList=[];
-        try{ let mpFireLoaded=await loadMetadata('fireLog'); if(Array.isArray(mpFireLoaded)) mpFireBackupList=mpFireLoaded; }catch(e){}
-        const backup={products:products, printQueue:printQueue, companies:companies, fireLog:mpFireBackupList, tarih:new Date().toISOString()};
+        const backup={products:products, printQueue:printQueue, companies:companies, tarih:new Date().toISOString()};
         const blob=new Blob([JSON.stringify(backup,null,2)],{type:"application/json"});
         const a=document.createElement("a");
         a.href=URL.createObjectURL(blob);
@@ -5977,9 +5898,7 @@ async function backupData(){
 // (Chrome, .json dosyasi paylastirmadigi icin yedek .txt uzantili gider; icerigi aynidir,
 //  "YEDEKTEN GERI YUKLE" .txt dosyasini da kabul eder.)
 async function backupToGoogleDrive(){
-    let mpFireDriveList=[];
-    try{ let mpFireLoaded2=await loadMetadata('fireLog'); if(Array.isArray(mpFireLoaded2)) mpFireDriveList=mpFireLoaded2; }catch(e){}
-    let data={products:products, printQueue:printQueue, companies:companies, fireLog:mpFireDriveList, tarih:new Date().toISOString()};
+    let data={products:products, printQueue:printQueue, companies:companies, tarih:new Date().toISOString()};
     let now=new Date();
     let stamp=now.getFullYear()+'-'+String(now.getMonth()+1).padStart(2,'0')+'-'+String(now.getDate()).padStart(2,'0')+'_'+String(now.getHours()).padStart(2,'0')+String(now.getMinutes()).padStart(2,'0');
     let json;
@@ -6124,7 +6043,6 @@ async function restoreData(){
                     products=cleaned;
                     if(data.printQueue && Array.isArray(data.printQueue)) printQueue=data.printQueue;
                     if(data.companies && Array.isArray(data.companies)) companies=data.companies;
-                    if(data.fireLog && Array.isArray(data.fireLog)){ try{ await saveMetadata('fireLog', data.fireLog); mpFireLogCache=data.fireLog; }catch(e){} }
                     let ok = await saveProducts();
                     if(!ok) return;
                     await loadPrintQueue();
@@ -6195,8 +6113,8 @@ async function compressAllImages(){
 
 // Event listeners and init
 async function initApp(){
-    // iPhone: ZXing tarama aninda degil, uygulama acilirken onceden yuklensin (hata olursa uygulama bozulmaz).
-    try{ mpIphonePreloadZXing(); }catch(e){}
+    try{ if(mpIsIOS()){ let b=document.getElementById('mpIphoneRefocusBtn'); if(b) b.style.display=''; } }catch(e){}
+    if(mpIsIOS()){ try{ mpIphonePreloadZXing(); }catch(e){} }
     let startupOk = true;
     try {
         await openIndexedDB();
@@ -6255,251 +6173,6 @@ async function initApp(){
         document.getElementById('clockDate').innerText = now.toLocaleDateString('tr-TR', {day:'2-digit', month:'2-digit'});
     }, 1000);
 }
-// ==============================================================
-//  MP SABAH SKT (Ozellik 1) + MP FIRE (Ozellik 3) + MP INDIRIM (Ozellik 5)
-//  Ek: 2026-12-11. Mevcut fonksiyonlara dokunulmaz; sadece yeni
-//  fonksiyonlar, yeni butonlar ve yeni modal'lar eklenir.
-//  Urunun kayitli fiyati hicbir yerde degistirilmez; indirim
-//  sadece etikette gosterilir. IndexedDB surumu degismez; fire
-//  kayitlari mevcut "metadata" deposunda "fireLog" anahtarinda tutulur.
-//  NOT: openAngebotFlow() fiyat parametresi almaz, her zaman
-//  items[0].price degerini yazar; bu yuzden indirim etiketi
-//  mevcut raf-etiketi CSS siniflari (.label-*) ve mevcut
-//  yazdirma-penceresi deseniyle olusturulur.
-// ==============================================================
-let mpFireLogCache = null;
-async function mpFireLoadLog(){
-    if(Array.isArray(mpFireLogCache)) return mpFireLogCache;
-    try{ let mpFireV = await loadMetadata('fireLog'); mpFireLogCache = Array.isArray(mpFireV) ? mpFireV : []; }
-    catch(e){ mpFireLogCache = []; }
-    return mpFireLogCache;
-}
-async function mpFireSaveLog(mpFireList){
-    mpFireLogCache = mpFireList;
-    try{ await saveMetadata('fireLog', mpFireList); }catch(e){}
-}
-function mpFireMoney(mpFireN){ let mpFireV = Number(mpFireN)||0; return mpFireV.toFixed(2)+' €'; }
-function mpSabahDayText(mpSabahD){
-    if(mpSabahD<0) return 'Süresi geçti ('+(-mpSabahD)+' gün)';
-    if(mpSabahD===0) return 'Bugün';
-    return mpSabahD+' gün kaldı';
-}
-function mpSabahGroupHtml(mpSabahTitle, mpSabahItems, mpSabahColor){
-    if(!mpSabahItems.length) return '';
-    let mpSabahTotal = 0;
-    mpSabahItems.forEach(function(mpSabahIt){ mpSabahTotal += (Number(mpSabahIt.p.quantity)||0) * (Number(mpSabahIt.p.price)||0); });
-    let mpSabahRows = mpSabahItems.map(function(mpSabahIt){
-        let mpSabahP = mpSabahIt.p;
-        let mpSabahIdx = products.indexOf(mpSabahP);
-        let mpSabahCls = (mpSabahIt.d<0||mpSabahIt.d===0) ? 'mp-skt-hap-flash-fast' : (mpSabahIt.d<=3 ? 'mp-skt-hap-flash' : 'mp-skt-hap-flash-med');
-        return '<div onclick="closeMpSabahModal();openProductDetailModal('+mpSabahIdx+')" style="background:var(--bg-card);border-radius:16px;padding:10px 12px;margin-bottom:6px;cursor:pointer;border:1px solid rgba(59,130,246,0.1);">'
-        + '<div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start;"><strong style="font-size:0.9rem;color:var(--text-primary);">'+escapeHtml(mpSabahP.name)+'</strong>'
-        + '<span class="'+mpSabahCls+'" style="font-weight:900;color:'+mpSabahColor+';white-space:nowrap;font-size:0.8rem;">'+mpSabahDayText(mpSabahIt.d)+'</span></div>'
-        + '<div style="font-size:0.78rem;color:var(--text-secondary);font-weight:600;margin-top:4px;">SKT: '+formatDateDMY(mpSabahP.expiry)+' · Stok: '+mpSabahP.quantity+' · '+(Number(mpSabahP.price)||0).toFixed(2)+' €</div>'
-        + '<div style="display:flex;gap:6px;margin-top:8px;"><button onclick="event.stopPropagation();mpIndirimSec('+mpSabahIdx+',20)" style="flex:1;border:none;border-radius:20px;padding:8px;color:white;font-weight:800;font-size:0.75rem;cursor:pointer;background:linear-gradient(135deg,#f59e0b,#d97706);">%20 İNDİRİM</button>'
-        + '<button onclick="event.stopPropagation();mpIndirimSec('+mpSabahIdx+',50)" style="flex:1;border:none;border-radius:20px;padding:8px;color:white;font-weight:800;font-size:0.75rem;cursor:pointer;background:linear-gradient(135deg,#ef4444,#dc2626);">%50 İNDİRİM</button></div></div>';
-    }).join('');
-    return '<div style="font-weight:900;font-size:0.95rem;color:'+mpSabahColor+';margin:14px 0 6px;">'+mpSabahTitle+' ('+mpSabahItems.length+' ürün · risk: '+mpFireMoney(mpSabahTotal)+')</div>' + mpSabahRows;
-}
-function openMpSabahModal(){
-    let mpSabahList = products.filter(function(p){ return p && !p.archived && !p.dormant && p.expiry && (Number(p.quantity)||0)>0; });
-    let mpSabahG = {expired:[], today:[], d13:[], d47:[]};
-    mpSabahList.forEach(function(p){
-        let d = daysUntilExpiry(p.expiry);
-        if(isNaN(d)) return;
-        if(d<0) mpSabahG.expired.push({p:p,d:d});
-        else if(d===0) mpSabahG.today.push({p:p,d:d});
-        else if(d<=3) mpSabahG.d13.push({p:p,d:d});
-        else if(d<=7) mpSabahG.d47.push({p:p,d:d});
-    });
-    ['expired','today','d13','d47'].forEach(function(k){ mpSabahG[k].sort(function(a,b){ return String(a.p.expiry).localeCompare(String(b.p.expiry)); }); });
-    let mpSabahCount = mpSabahG.expired.length + mpSabahG.today.length + mpSabahG.d13.length + mpSabahG.d47.length;
-    let mpSabahValue = 0;
-    ['expired','today','d13','d47'].forEach(function(k){ mpSabahG[k].forEach(function(it){ mpSabahValue += (Number(it.p.quantity)||0)*(Number(it.p.price)||0); }); });
-    let mpSabahHtml = '<div style="background:rgba(59,130,246,0.12);border:1px solid rgba(59,130,246,0.25);border-radius:20px;padding:12px 14px;font-weight:800;font-size:0.9rem;">7 gün içinde bitecek / süresi geçmiş: <b>'+mpSabahCount+' ürün</b><br>Riskteki toplam değer: <b>'+mpFireMoney(mpSabahValue)+'</b></div>';
-    mpSabahHtml += mpSabahGroupHtml('Süresi geçmiş', mpSabahG.expired, '#7f1d1d');
-    mpSabahHtml += mpSabahGroupHtml('Bugün', mpSabahG.today, '#b91c1c');
-    mpSabahHtml += mpSabahGroupHtml('1-3 gün', mpSabahG.d13, '#dc2626');
-    mpSabahHtml += mpSabahGroupHtml('4-7 gün', mpSabahG.d47, '#ef4444');
-    if(!mpSabahCount) mpSabahHtml += '<div style="text-align:center;padding:24px 8px;color:var(--text-secondary);font-weight:700;">7 gün içinde bitecek ürün yok.</div>';
-    document.getElementById('mpSabahContent').innerHTML = mpSabahHtml;
-    document.getElementById('mpSabahModal').style.display = 'flex';
-}
-function closeMpSabahModal(){ let m=document.getElementById('mpSabahModal'); if(m) m.style.display='none'; }
-async function mpFireAsk(idx){
-    let p = products[idx];
-    if(!p){ return; }
-    let mpFireMax = Number(p.quantity)||0;
-    if(mpFireMax<=0){ showToast('Stokta ürün yok'); return; }
-    let mpFireQ = prompt('Kaç adet fireye atılsın? (Stok: '+mpFireMax+')', '1');
-    if(mpFireQ===null) return;
-    let mpFireQty = parseInt(mpFireQ, 10);
-    if(isNaN(mpFireQty)||mpFireQty<=0){ showToast('Geçerli bir adet girin'); return; }
-    if(mpFireQty>mpFireMax){ showToast('Stoktan fazla fire atılamaz (en fazla '+mpFireMax+')'); return; }
-    let mpFireReason = prompt('Fire nedeni (isteğe bağlı):', '');
-    if(mpFireReason===null) return;
-    if(!confirm(mpFireQty+' adet "'+p.name+'" fireye atılsın mı?')) return;
-    await mpFireAdd(idx, mpFireQty, (mpFireReason||'').trim());
-}
-async function mpFireAdd(idx, qty, reason){
-    let p = products[idx];
-    if(!p) return;
-    let mpFireUnit = Number(p.price)||0;
-    let mpFireEntry = {id: Date.now()+'_'+Math.floor(Math.random()*100000), date: new Date().toISOString(), productId: (p.id!=null?p.id:null), barcode: p.barcode||'', name: p.name||'', qty: qty, unitPrice: mpFireUnit, totalLoss: Math.round(mpFireUnit*qty*100)/100, reason: reason||''};
-    let mpFireLog = await mpFireLoadLog();
-    mpFireLog.push(mpFireEntry);
-    await mpFireSaveLog(mpFireLog);
-    p.quantity = (Number(p.quantity)||0) - qty;
-    await saveProducts();
-    try{ await updateUI(); }catch(e){}
-    try{
-        let mpFireDetail = document.getElementById('productDetailModal');
-        if(mpFireDetail && mpFireDetail.style.display==='flex'){ openProductDetailModal(idx); }
-        else {
-            let mpFireResult = document.getElementById('resultModal');
-            if(mpFireResult && mpFireResult.style.display==='flex'){ showResult(products[idx]); }
-        }
-    }catch(e){}
-    showToast(qty+' adet fireye atıldı');
-}
-async function openMpFireModal(){
-    let mpFireLog = await mpFireLoadLog();
-    let mpFireSorted = mpFireLog.slice().sort(function(a,b){ return String(b.date||'').localeCompare(String(a.date||'')); });
-    let mpFireTotal = 0;
-    mpFireSorted.forEach(function(e){ mpFireTotal += Number(e.totalLoss)||0; });
-    let mpFireNow = new Date();
-    let mpFireYm = mpFireNow.getFullYear()+'-'+String(mpFireNow.getMonth()+1).padStart(2,'0');
-    let mpFireMonth = 0;
-    mpFireSorted.forEach(function(e){ if(String(e.date||'').slice(0,7)===mpFireYm) mpFireMonth += Number(e.totalLoss)||0; });
-    let mpFireHtml = '<div style="background:rgba(239,68,68,0.10);border:1px solid rgba(239,68,68,0.25);border-radius:20px;padding:12px 14px;font-weight:800;font-size:0.9rem;">Bu ay fire: <b>'+mpFireMoney(mpFireMonth)+'</b><br>Toplam fire: <b>'+mpFireMoney(mpFireTotal)+'</b> ('+mpFireSorted.length+' kayıt)</div>'
-    + '<button onclick="mpFireExportCsv()" style="width:100%;margin-top:10px;border:none;border-radius:30px;padding:12px;background:linear-gradient(135deg,#10b981,#059669);color:white;font-weight:800;font-size:0.85rem;cursor:pointer;">CSV OLARAK İNDİR</button>';
-    if(!mpFireSorted.length){
-        mpFireHtml += '<div style="text-align:center;padding:24px 8px;color:var(--text-secondary);font-weight:700;">Henüz fire kaydı yok.</div>';
-    } else {
-        mpFireHtml += mpFireSorted.map(function(e){
-            return '<div style="background:var(--bg-card);border-radius:16px;padding:10px 12px;margin-top:8px;border:1px solid rgba(239,68,68,0.15);">'
-            + '<div style="display:flex;justify-content:space-between;gap:8px;"><strong style="font-size:0.9rem;color:var(--text-primary);">'+escapeHtml(e.name||'')+'</strong>'
-            + '<span style="font-weight:900;color:#dc2626;white-space:nowrap;">'+mpFireMoney(e.totalLoss)+'</span></div>'
-            + '<div style="font-size:0.78rem;color:var(--text-secondary);font-weight:600;margin-top:4px;">'+formatDateDMY(String(e.date||'').slice(0,10))+' · '+e.qty+' adet · '+(Number(e.unitPrice)||0).toFixed(2)+' €'+(e.reason?(' · '+escapeHtml(e.reason)):'')+'</div>'
-            + '<button onclick="mpFireDelete(\''+String(e.id).replace(/\'/g,'')+'\')" style="margin-top:8px;border:none;border-radius:20px;padding:7px 14px;background:linear-gradient(135deg,#ef4444,#dc2626);color:white;font-weight:800;font-size:0.72rem;cursor:pointer;">SİL</button></div>';
-        }).join('');
-    }
-    document.getElementById('mpFireContent').innerHTML = mpFireHtml;
-    document.getElementById('mpFireModal').style.display = 'flex';
-}
-function closeMpFireModal(){ let m=document.getElementById('mpFireModal'); if(m) m.style.display='none'; }
-async function mpFireDelete(mpFireId){
-    if(!confirm('Bu fire kaydı silinsin mi?')) return;
-    let mpFireLog = await mpFireLoadLog();
-    mpFireLog = mpFireLog.filter(function(e){ return String(e.id)!==String(mpFireId); });
-    await mpFireSaveLog(mpFireLog);
-    openMpFireModal();
-}
-async function mpFireExportCsv(){
-    let mpFireLog = await mpFireLoadLog();
-    if(!mpFireLog.length){ showToast('Fire kaydı yok'); return; }
-    let mpFireSorted = mpFireLog.slice().sort(function(a,b){ return String(b.date||'').localeCompare(String(a.date||'')); });
-    function mpFireCsvCell(v){ return '"'+String(v==null?'':v).replace(/"/g,'""')+'"'; }
-    let mpFireCsv = '﻿Tarih,Urun,Barkod,Adet,Birim Fiyat,Toplam Zarar,Neden\n';
-    mpFireSorted.forEach(function(e){
-        mpFireCsv += formatDateDMY(String(e.date||'').slice(0,10))+','+mpFireCsvCell(e.name)+','+mpFireCsvCell(e.barcode)+','+e.qty+','+(Number(e.unitPrice)||0).toFixed(2)+','+(Number(e.totalLoss)||0).toFixed(2)+','+mpFireCsvCell(e.reason)+'\n';
-    });
-    let mpFireBlob = new Blob([mpFireCsv], {type:'text/csv;charset=utf-8;'});
-    let mpFireA = document.createElement('a');
-    mpFireA.href = URL.createObjectURL(mpFireBlob);
-    let mpFireNow = new Date();
-    mpFireA.download = 'MarketPro_Fire_'+mpFireNow.getFullYear()+'-'+String(mpFireNow.getMonth()+1).padStart(2,'0')+'-'+String(mpFireNow.getDate()).padStart(2,'0')+'.csv';
-    document.body.appendChild(mpFireA);
-    mpFireA.click();
-    mpFireA.remove();
-    setTimeout(function(){ URL.revokeObjectURL(mpFireA.href); }, 2000);
-    showToast('Fire listesi indirildi');
-}
-let mpIndirimLast = null;
-function mpIndirimHesapla(mpIndirimFiyat, mpIndirimPct){
-    return Math.round(Number(mpIndirimFiyat)*(1-mpIndirimPct/100)*100)/100;
-}
-function mpIndirimSec(idx, pct){
-    let p = products[idx];
-    if(!p){ return; }
-    let mpIndirimOld = Number(p.price)||0;
-    if(mpIndirimOld<=0){ showToast('Bu ürünün fiyatı yok'); return; }
-    let mpIndirimNew = mpIndirimHesapla(mpIndirimOld, pct);
-    mpIndirimGoster(idx, pct, mpIndirimOld, mpIndirimNew);
-}
-function mpIndirimCellHtml(p, pct, mpIndirimOld, mpIndirimNew, mpIndirimBid){
-    let mpIndirimIp = Math.floor(mpIndirimNew);
-    let mpIndirimIc = Math.round((mpIndirimNew-mpIndirimIp)*100);
-    let mpIndirimCents = mpIndirimIc<10 ? '0'+mpIndirimIc : ''+mpIndirimIc;
-    let mpIndirimImg = p.image ? '<img src="'+p.image+'">' : '<div class="label-noimg">FOTO</div>';
-    let mpIndirimCode = '';
-    if(p.labelType==='qr'){ mpIndirimCode = '<div style="width:19mm;height:19mm;flex-shrink:0;">'+buildQrSvgString(p.barcode||p.name)+'</div>'; }
-    else { mpIndirimCode = '<svg id="'+mpIndirimBid+'" class="barcode-svg"></svg>'; }
-    return '<td class="label-cell"><div class="label-outer"><div style="position:absolute;top:1mm;right:1.5mm;background:#dc2626;color:white;font-weight:900;font-size:9pt;border-radius:3mm;padding:1mm 2.5mm;z-index:2;">%'+pct+' İNDİRİM</div>'
-    + '<div class="label-body"><div class="label-img-box">'+mpIndirimImg+'</div><div class="label-text"><div class="label-product-name">'+escapeHtml(p.name)+'</div>'
-    + '<div style="font-size:8pt;font-weight:700;color:#64748b;text-decoration:line-through;">'+mpIndirimOld.toFixed(2)+' €</div>'
-    + '<div class="label-price-row"><span class="label-price">'+mpIndirimIp+'<span class="cents">,'+mpIndirimCents+'</span></span><span class="currency">€</span></div></div></div>'
-    + '<div class="label-barcode">'+mpIndirimCode+'</div></div></td>';
-}
-function mpIndirimGoster(idx, pct, mpIndirimOld, mpIndirimNew){
-    let p = products[idx];
-    if(!p) return;
-    mpIndirimLast = {idx:idx, pct:pct, old:mpIndirimOld, newPrice:mpIndirimNew};
-    let mpIndirimPxW = Math.round(210*3.779527);
-    let mpIndirimPxH = Math.round(297*3.779527);
-    let mpIndirimScale = Math.min((window.innerWidth*0.85-48)/mpIndirimPxW, (window.innerHeight*0.70)/mpIndirimPxH, 1);
-    let mpIndirimSW = Math.round(mpIndirimPxW*mpIndirimScale);
-    let mpIndirimSH = Math.round(mpIndirimPxH*mpIndirimScale);
-    let mpIndirimCells = '';
-    for(let i=0;i<21;i++){
-        if(i===0){ mpIndirimCells += mpIndirimCellHtml(p, pct, mpIndirimOld, mpIndirimNew, 'mpIndirim-bc'); }
-        else { mpIndirimCells += '<td class="label-cell" style="visibility:hidden;"></td>'; }
-        if((i+1)%3===0 && i!==20) mpIndirimCells += '</tr><tr>';
-    }
-    document.getElementById('mpIndirimContent').innerHTML =
-        '<div style="text-align:center;font-weight:800;font-size:0.9rem;margin-bottom:10px;">'+escapeHtml(p.name)+' · <span style="text-decoration:line-through;color:#64748b;">'+mpIndirimOld.toFixed(2)+' €</span> → <span style="color:#dc2626;">'+mpIndirimNew.toFixed(2)+' €</span> (%'+pct+')</div>'
-        + '<div style="width:'+mpIndirimSW+'px;height:'+mpIndirimSH+'px;margin:0 auto;overflow:hidden;position:relative;box-shadow:0 4px 16px rgba(0,0,0,0.4);background:white;border-radius:8px;"><div style="position:absolute;top:0;left:0;width:'+mpIndirimPxW+'px;height:'+mpIndirimPxH+'px;transform:scale('+mpIndirimScale+');transform-origin:top left;"><div class="label-grid-container"><table class="label-grid"><tr>'+mpIndirimCells+'</tr></table></div></div></div>'
-        + '<div style="display:flex;gap:8px;margin-top:12px;"><button onclick="mpIndirimPrint()" style="flex:1;border:none;border-radius:30px;padding:13px;background:linear-gradient(135deg,#ef4444,#b91c1c);color:white;font-weight:800;font-size:0.85rem;cursor:pointer;">YAZDIR</button>'
-        + '<button onclick="closeMpIndirimModal()" style="flex:1;border:none;border-radius:30px;padding:13px;background:linear-gradient(135deg,#64748b,#475569);color:white;font-weight:800;font-size:0.85rem;cursor:pointer;">KAPAT</button></div>'
-        + '<div style="text-align:center;font-size:0.75rem;color:var(--text-secondary);font-weight:600;margin-top:8px;">Ürünün kayıtlı fiyatı değişmedi, sadece bu etiket indirimli.</div>';
-    document.getElementById('mpIndirimModal').style.display = 'flex';
-    setTimeout(function(){
-        try{ if(p.labelType!=='qr'){ JsBarcode('#mpIndirim-bc', p.barcode, {format:'CODE128', width:1.7, height:32, displayValue:true, fontSize:12, margin:2}); fitBarcodeSvg('mpIndirim-bc'); } }catch(e){}
-    }, 80);
-    showToast('İndirim etiketi hazır: '+mpIndirimOld.toFixed(2)+' € → '+mpIndirimNew.toFixed(2)+' €');
-}
-function closeMpIndirimModal(){ let m=document.getElementById('mpIndirimModal'); if(m) m.style.display='none'; }
-function mpIndirimPrint(){
-    if(!mpIndirimLast){ showToast('Önce bir indirim seçin'); return; }
-    let p = products[mpIndirimLast.idx];
-    if(!p){ showToast('Ürün bulunamadı'); return; }
-    let mpIndirimPct = mpIndirimLast.pct;
-    let mpIndirimOld = mpIndirimLast.old;
-    let mpIndirimNew = mpIndirimLast.newPrice;
-    let w = window.open('', '_blank');
-    if(!w){ showToast('Açılır pencere engellendi! Tarayıcı ayarlarından izin verin.'); return; }
-    let mpIndirimCells = '';
-    for(let i=0;i<21;i++){
-        if(i===0){ mpIndirimCells += mpIndirimCellHtml(p, mpIndirimPct, mpIndirimOld, mpIndirimNew, 'mpi-bc-0'); }
-        else { mpIndirimCells += '<td class="label-cell" style="visibility:hidden;"></td>'; }
-        if((i+1)%3===0 && i!==20) mpIndirimCells += '</tr><tr>';
-    }
-    let mpIndirimBarcodeInit = '';
-    if(p.labelType!=='qr'){
-        mpIndirimBarcodeInit = 'try{JsBarcode("#mpi-bc-0","'+escapeJsString(p.barcode)+'",{format:"CODE128",width:1.7,height:32,displayValue:true,fontSize:12,margin:2});var _bsvg=document.getElementById("mpi-bc-0");if(_bsvg){var _w=_bsvg.getAttribute("width"),_h=_bsvg.getAttribute("height");if(_w&&_h&&!_bsvg.getAttribute("viewBox"))_bsvg.setAttribute("viewBox","0 0 "+_w+" "+_h);_bsvg.setAttribute("width","100%");_bsvg.style.width="100%";_bsvg.style.height="auto";}}catch(e){}\n';
-    }
-    let mpIndirimStyle = '<style>\n@page{size:A4 portrait;margin:0;}\n*{margin:0;padding:0;box-sizing:border-box;}\nbody{margin:0;padding:0;background:white;}\n.toolbar{position:fixed;top:0;left:0;width:100%;background:#222;color:white;padding:12px;text-align:center;z-index:99;font-family:system-ui,sans-serif;}\n.toolbar button{background:#e67e22;border:none;border-radius:30px;padding:12px 28px;color:white;font-weight:800;font-size:16px;cursor:pointer;}\n.sheets{margin-top:64px;}\n.label-grid-container{width:210mm;margin:0 auto;}\n.label-grid{width:210mm;border-collapse:collapse;table-layout:fixed;margin:0 auto;}\n.label-cell{width:70mm;height:41.3mm;padding:0;border:none;vertical-align:top;overflow:hidden;}\n.label-outer{width:100%;height:100%;box-sizing:border-box;border:0.4mm solid #1a1a1a;border-radius:2.5mm;overflow:hidden;position:relative;background:white;display:flex;flex-direction:column;}\n.label-body{flex:1;display:flex;gap:2mm;padding:2mm 2.5mm 0.5mm;box-sizing:border-box;min-height:0;align-items:center;}\n.label-img-box{width:22mm;height:100%;display:flex;align-items:center;justify-content:center;overflow:hidden;flex-shrink:0;}\n.label-img-box img{max-width:100%;max-height:100%;object-fit:contain;}\n.label-noimg{color:#999;font-size:5pt;font-family:Arial,sans-serif;font-weight:700;width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:#f5f5f5;border-radius:1mm;}\n.label-text{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:1mm;}\n.label-product-name{font-family:Georgia,\'Times New Roman\',serif;font-size:8.6pt;font-weight:900;color:#1a1a1a;line-height:1.15;width:100%;overflow:hidden;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;}\n.label-price-row{display:flex;align-items:baseline;width:100%;justify-content:flex-end;padding-right:1.5mm;box-sizing:border-box;}\n.label-price{font-family:Georgia,\'Times New Roman\',serif;font-size:24pt;font-weight:900;color:#c60000;line-height:1;}\n.label-price .cents{font-size:14pt;}\n.label-price .currency{font-family:Georgia,serif;font-size:16pt;font-weight:900;color:#c60000;margin-left:1mm;}\n.label-barcode{align-self:flex-start;width:34mm;margin:0 0 0.8mm 2.5mm;border-top:0.25mm dashed #999;padding:0.3mm 0 0;display:flex;align-items:center;justify-content:center;height:7mm;box-sizing:border-box;overflow:hidden;}\n.barcode-svg{width:100%;height:auto;display:block;}\n@media print{.toolbar{display:none!important;}.sheets{margin-top:0!important;}}\n</style>';
-    let mpIndirimJsLib = '<sc'+'ript src="libs/jsbarcode.min.js"></sc'+'ript>';
-    let mpIndirimJsInit = '<sc'+'ript>\nwindow.addEventListener("load", function(){\n' + mpIndirimBarcodeInit + '\nsetTimeout(function(){ try{window.focus();}catch(e){} window.print(); }, 800);\n});\n</sc'+'ript>';
-    let mpIndirimHtml = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>İndirim Etiketi</title>' + mpIndirimStyle + mpIndirimJsLib + '</head><body>';
-    mpIndirimHtml += '<div class="toolbar"><button onclick="window.print()">YAZDIR</button></div>';
-    mpIndirimHtml += '<div class="sheets"><div class="label-grid-container"><table class="label-grid"><tr>'+mpIndirimCells+'</tr></table></div></div>';
-    mpIndirimHtml += mpIndirimJsInit + '</body></html>';
-    w.document.write(mpIndirimHtml);
-    w.document.close();
-    showToast('Yazdırma penceresi açıldı.');
-}
-
 if(document.readyState === 'loading'){
     document.addEventListener('DOMContentLoaded', initApp);
 } else {
